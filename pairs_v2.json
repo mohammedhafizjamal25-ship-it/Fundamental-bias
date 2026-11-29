@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-29 03:34",
+ "generated_utc": "2026-11-29 13:04",
  "demo": false,
  "instruments": [
   {
@@ -829,9 +829,9 @@
    "name": "Gold",
    "type": "commodity",
    "sub": "precious",
-   "price": 3639.6,
-   "chg1d": 2.94,
-   "chg5d": -1.25,
+   "price": 3668.5,
+   "chg1d": 3.75,
+   "chg5d": -0.46,
    "composite": -35.7,
    "bias": "Strong bearish",
    "confidence": 56,
@@ -915,7 +915,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -9.7%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -9.0%."
     }
    ],
    "expected": -36.9,
@@ -926,9 +926,9 @@
    "name": "Silver",
    "type": "commodity",
    "sub": "precious",
-   "price": 43.167,
-   "chg1d": 7.78,
-   "chg5d": -2.6,
+   "price": 43.702,
+   "chg1d": 9.11,
+   "chg5d": -1.39,
    "composite": -35.7,
    "bias": "Strong bearish",
    "confidence": 56,
@@ -1012,7 +1012,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -17.3%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -16.3%."
     }
    ],
    "expected": -36.9,
@@ -1023,9 +1023,9 @@
    "name": "Platinum",
    "type": "commodity",
    "sub": "precious",
-   "price": 1313.9,
-   "chg1d": 5.84,
-   "chg5d": -2.5,
+   "price": 1312.4,
+   "chg1d": 5.72,
+   "chg5d": -2.61,
    "composite": -35.7,
    "bias": "Strong bearish",
    "confidence": 56,
@@ -1109,7 +1109,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -12.1%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -12.2%."
     }
    ],
    "expected": -36.9,
@@ -1120,9 +1120,9 @@
    "name": "Copper",
    "type": "commodity",
    "sub": "industrial",
-   "price": 5.517,
-   "chg1d": 3.46,
-   "chg5d": -1.92,
+   "price": 5.6005,
+   "chg1d": 5.03,
+   "chg5d": -0.44,
    "composite": -66.7,
    "bias": "Strong bearish",
    "confidence": 80,
@@ -1213,7 +1213,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -16.2%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -14.9%."
     }
    ],
    "expected": -65.5,
@@ -1312,10 +1312,10 @@
    "name": "Brent crude oil",
    "type": "commodity",
    "sub": "energy",
-   "price": 95.44,
-   "chg1d": 0.88,
-   "chg5d": 3.76,
-   "composite": -58.3,
+   "price": 90.84,
+   "chg1d": -3.98,
+   "chg5d": -1.24,
+   "composite": -67.7,
    "bias": "Strong bearish",
    "confidence": 75,
    "coverage": "8/8 factors live",
@@ -1324,7 +1324,7 @@
    ],
    "headwinds": [
     "Global growth (stocks, China, copper)",
-    "US dollar trend"
+    "Price trend and momentum"
    ],
    "factors": [
     {
@@ -1386,13 +1386,13 @@
     {
      "key": "trend",
      "name": "Price trend and momentum",
-     "score": -1.0,
+     "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and above its 200-day average; 20-day move -16.9%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -20.9%."
     }
    ],
-   "expected": -53.6,
+   "expected": -67.7,
    "expected_bias": "Strong bearish"
   },
   {
@@ -1489,63 +1489,9 @@
    "name": "Wheat",
    "type": "commodity",
    "sub": "agri",
-   "price": 566.5,
-   "chg1d": 0.18,
-   "chg5d": -2.03,
-   "composite": -92.9,
-   "bias": "Strong bearish",
-   "confidence": 100,
-   "coverage": "4/4 factors live",
-   "supports": [],
-   "headwinds": [
-    "Price trend and momentum",
-    "US dollar trend"
-   ],
-   "factors": [
-    {
-     "key": "usd",
-     "name": "US dollar trend",
-     "score": -2.0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "DXY 104.01, above its 50-day average, +1.9% in 1 month. Positive means a weaker dollar."
-    },
-    {
-     "key": "risk",
-     "name": "Risk appetite",
-     "score": -1,
-     "weight": 0.5,
-     "ok": true,
-     "detail": "VIX 23.8, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
-    },
-    {
-     "key": "growth",
-     "name": "Global growth (stocks, China, copper)",
-     "score": -2.0,
-     "weight": 0.5,
-     "ok": true,
-     "detail": "Trend scores: US stocks -2, China stocks -2, copper -2. Positive means stronger global growth."
-    },
-    {
-     "key": "trend",
-     "name": "Price trend and momentum",
-     "score": -2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -6.2%."
-    }
-   ],
-   "expected": -100,
-   "expected_bias": "Strong bearish"
-  },
-  {
-   "symbol": "ZC=F",
-   "name": "Corn",
-   "type": "commodity",
-   "sub": "agri",
-   "price": 446.75,
-   "chg1d": 1.59,
-   "chg5d": 1.77,
+   "price": 591.0,
+   "chg1d": 4.51,
+   "chg5d": 2.2,
    "composite": -71.4,
    "bias": "Strong bearish",
    "confidence": 100,
@@ -1586,10 +1532,64 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.0%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.1%."
     }
    ],
    "expected": -67.8,
+   "expected_bias": "Strong bearish"
+  },
+  {
+   "symbol": "ZC=F",
+   "name": "Corn",
+   "type": "commodity",
+   "sub": "agri",
+   "price": 463.0,
+   "chg1d": 5.29,
+   "chg5d": 5.47,
+   "composite": -50.0,
+   "bias": "Strong bearish",
+   "confidence": 75,
+   "coverage": "4/4 factors live",
+   "supports": [],
+   "headwinds": [
+    "US dollar trend",
+    "Global growth (stocks, China, copper)"
+   ],
+   "factors": [
+    {
+     "key": "usd",
+     "name": "US dollar trend",
+     "score": -2.0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "DXY 104.01, above its 50-day average, +1.9% in 1 month. Positive means a weaker dollar."
+    },
+    {
+     "key": "risk",
+     "name": "Risk appetite",
+     "score": -1,
+     "weight": 0.5,
+     "ok": true,
+     "detail": "VIX 23.8, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
+    },
+    {
+     "key": "growth",
+     "name": "Global growth (stocks, China, copper)",
+     "score": -2.0,
+     "weight": 0.5,
+     "ok": true,
+     "detail": "Trend scores: US stocks -2, China stocks -2, copper -2. Positive means stronger global growth."
+    },
+    {
+     "key": "trend",
+     "name": "Price trend and momentum",
+     "score": 0.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Price is below its 50-day and above its 200-day average; 20-day move +2.6%."
+    }
+   ],
+   "expected": -35.7,
    "expected_bias": "Strong bearish"
   },
   {
@@ -2069,9 +2069,9 @@
    "name": "10-year T-note futures",
    "type": "bond",
    "sub": "",
-   "price": 106.66,
-   "chg1d": -0.5,
-   "chg5d": 0.74,
+   "price": 106.53,
+   "chg1d": -0.61,
+   "chg5d": 0.62,
    "composite": -4.3,
    "bias": "Neutral",
    "confidence": 38,
@@ -2147,7 +2147,7 @@
      "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and below its 200-day average; 20-day move +0.4%."
+     "detail": "Price is above its 50-day and below its 200-day average; 20-day move +0.3%."
     }
    ],
    "expected": -3.6,
@@ -2158,9 +2158,9 @@
    "name": "30-year T-bond futures",
    "type": "bond",
    "sub": "",
-   "price": 107.47,
-   "chg1d": -1.06,
-   "chg5d": 1.12,
+   "price": 106.94,
+   "chg1d": -1.55,
+   "chg5d": 0.62,
    "composite": -4.3,
    "bias": "Neutral",
    "confidence": 38,
@@ -2236,7 +2236,7 @@
      "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and below its 200-day average; 20-day move +0.2%."
+     "detail": "Price is above its 50-day and below its 200-day average; 20-day move -0.3%."
     }
    ],
    "expected": -3.6,
@@ -2247,9 +2247,9 @@
    "name": "Bitcoin",
    "type": "crypto",
    "sub": "",
-   "price": 59223.37,
-   "chg1d": -1.07,
-   "chg5d": -3.25,
+   "price": 58910.91,
+   "chg1d": -0.69,
+   "chg5d": -1.4,
    "composite": -25.0,
    "bias": "Bearish",
    "confidence": 73,
@@ -2349,7 +2349,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -20.6%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -21.7%."
     }
    ],
    "expected": -25.0,
@@ -2360,9 +2360,9 @@
    "name": "Ethereum",
    "type": "crypto",
    "sub": "",
-   "price": 1641.81,
-   "chg1d": -1.16,
-   "chg5d": -3.92,
+   "price": 1633.27,
+   "chg1d": -0.77,
+   "chg5d": -2.65,
    "composite": -32.3,
    "bias": "Bearish",
    "confidence": 75,
@@ -2470,7 +2470,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -22.6%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -23.4%."
     }
    ],
    "expected": -32.3,
@@ -2481,9 +2481,9 @@
    "name": "Solana",
    "type": "crypto",
    "sub": "",
-   "price": 70.32,
-   "chg1d": -1.76,
-   "chg5d": -2.31,
+   "price": 70.55,
+   "chg1d": 0.13,
+   "chg5d": 1.31,
    "composite": -32.3,
    "bias": "Bearish",
    "confidence": 75,
@@ -2602,9 +2602,9 @@
    "name": "XRP",
    "type": "crypto",
    "sub": "",
-   "price": 0.936,
-   "chg1d": -1.27,
-   "chg5d": -0.38,
+   "price": 0.9262,
+   "chg1d": -1.36,
+   "chg5d": 0.2,
    "composite": -32.3,
    "bias": "Bearish",
    "confidence": 75,
@@ -2712,7 +2712,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -15.7%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -15.6%."
     }
    ],
    "expected": -32.3,
@@ -2723,9 +2723,9 @@
    "name": "BNB",
    "type": "crypto",
    "sub": "",
-   "price": 550.42,
-   "chg1d": -0.68,
-   "chg5d": -0.98,
+   "price": 546.92,
+   "chg1d": -0.86,
+   "chg5d": -0.15,
    "composite": -32.3,
    "bias": "Bearish",
    "confidence": 75,
@@ -2833,7 +2833,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -19.4%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -20.7%."
     }
    ],
    "expected": -32.3,
@@ -4240,10 +4240,10 @@
    "PL=F": -35.7,
    "HG=F": -66.7,
    "CL=F": -67.7,
-   "BZ=F": -58.3,
+   "BZ=F": -67.7,
    "NG=F": -30.2,
-   "ZW=F": -92.9,
-   "ZC=F": -71.4,
+   "ZW=F": -71.4,
+   "ZC=F": -50.0,
    "ZS=F": -7.1,
    "NQ=F": -43.1,
    "ES=F": -44.8,
