@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-04 06:53",
+ "generated_utc": "2026-12-04 15:41",
  "demo": false,
  "market": {
-  "gold": 3670.8,
-  "dxy": 105.14,
-  "btc": 51529.0,
+  "gold": 3745.1,
+  "dxy": 104.87,
+  "btc": 51016.0,
   "us10y": 5.07,
   "real10y": 2.91
  },
  "assets": {
   "gold": {
-   "composite": -69.4,
+   "composite": -61.1,
    "bias": "Strong bearish",
-   "expected": -86.1,
+   "expected": -73.6,
    "expected_bias": "Strong bearish",
    "confidence": 86,
    "factors": [
@@ -35,10 +35,10 @@
     {
      "key": "macro",
      "name": "CPI, PCE, NFP, unemployment",
-     "score": -1.0,
+     "score": -0.5,
      "weight": 1.0,
      "ok": true,
-     "detail": "CPI 4.1% y/y (+0.54pt vs 3m ago); PCE 3.8% y/y (+0.47pt vs 3m ago); NFP 3m avg +137k; unemployment 4.1% (+0.0pt in 3m). Hot data = hawkish = bearish; soft data = dovish = bullish."
+     "detail": "CPI 4.1% y/y (+0.54pt vs 3m ago); PCE 3.8% y/y (+0.47pt vs 3m ago); NFP 3m avg +47k; unemployment 4.0% (-0.1pt in 3m). Hot data = hawkish = bearish; soft data = dovish = bullish."
     },
     {
      "key": "dollar",
@@ -46,15 +46,15 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 105.14, above its 50d average (102.62), +3.5% in 1m. 60d correlation with gold: -0.07."
+     "detail": "DXY 104.87, above its 50d average (102.61), +3.3% in 1m. 60d correlation with gold: -0.07."
     },
     {
      "key": "risk",
      "name": "Geopolitical risk and safe haven",
-     "score": 0,
+     "score": 1,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 18.5, S&P 500 -5.3% from 3m high. Fear lifts gold, hurts BTC."
+     "detail": "VIX 21.3, S&P 500 -6.3% from 3m high. Fear lifts gold, hurts BTC."
     },
     {
      "key": "demand",
@@ -62,7 +62,7 @@
      "score": -0.5,
      "weight": 1.0,
      "ok": true,
-     "detail": "Central-bank buying input +1 (structural net buying since 2022; edit manual.json). GLD -8.0% in 1m, volume x1.17. IBIT -34.5% in 1m, volume x1.34 vs 3m avg."
+     "detail": "Central-bank buying input +1 (structural net buying since 2022; edit manual.json). GLD -9.0% in 1m, volume x1.14. IBIT -32.9% in 1m, volume x1.30 vs 3m avg."
     },
     {
      "key": "sentiment",
@@ -73,7 +73,9 @@
      "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 19th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 6. Crowded positioning is treated as a contrarian warning."
     }
    ],
-   "supports": [],
+   "supports": [
+    "Geopolitical risk and safe haven"
+   ],
    "headwinds": [
     "Treasury and real yields",
     "US dollar (DXY)"
@@ -81,11 +83,11 @@
    "coverage": "7/7 factors live"
   },
   "btc": {
-   "composite": -61.1,
+   "composite": -66.7,
    "bias": "Strong bearish",
-   "expected": -61.1,
+   "expected": -69.5,
    "expected_bias": "Strong bearish",
-   "confidence": 71,
+   "confidence": 86,
    "factors": [
     {
      "key": "policy",
@@ -106,10 +108,10 @@
     {
      "key": "macro",
      "name": "CPI, PCE, NFP, unemployment",
-     "score": -1.0,
+     "score": -0.5,
      "weight": 1.0,
      "ok": true,
-     "detail": "CPI 4.1% y/y (+0.54pt vs 3m ago); PCE 3.8% y/y (+0.47pt vs 3m ago); NFP 3m avg +137k; unemployment 4.1% (+0.0pt in 3m). Hot data = hawkish = bearish; soft data = dovish = bullish."
+     "detail": "CPI 4.1% y/y (+0.54pt vs 3m ago); PCE 3.8% y/y (+0.47pt vs 3m ago); NFP 3m avg +47k; unemployment 4.0% (-0.1pt in 3m). Hot data = hawkish = bearish; soft data = dovish = bullish."
     },
     {
      "key": "dollar",
@@ -117,15 +119,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 105.14, above its 50d average (102.62), +3.5% in 1m. 60d correlation with gold: -0.07."
+     "detail": "DXY 104.87, above its 50d average (102.61), +3.3% in 1m. 60d correlation with gold: -0.07."
     },
     {
      "key": "risk",
      "name": "Geopolitical risk and safe haven",
-     "score": 0,
+     "score": -1,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 18.5, S&P 500 -5.3% from 3m high. Fear lifts gold, hurts BTC."
+     "detail": "VIX 21.3, S&P 500 -6.3% from 3m high. Fear lifts gold, hurts BTC."
     },
     {
      "key": "demand",
@@ -133,7 +135,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Central-bank buying input +1 (structural net buying since 2022; edit manual.json). GLD -8.0% in 1m, volume x1.17. IBIT -34.5% in 1m, volume x1.34 vs 3m avg."
+     "detail": "Central-bank buying input +1 (structural net buying since 2022; edit manual.json). GLD -9.0% in 1m, volume x1.14. IBIT -32.9% in 1m, volume x1.30 vs 3m avg."
     },
     {
      "key": "sentiment",
@@ -356,8 +358,8 @@
   },
   {
    "date": "2026-12-04",
-   "gold": -69.4,
-   "btc": -61.1
+   "gold": -61.1,
+   "btc": -66.7
   }
  ]
 }
