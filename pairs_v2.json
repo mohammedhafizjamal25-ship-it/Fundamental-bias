@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-14 12:41",
+ "generated_utc": "2026-12-15 10:20",
  "demo": false,
  "instruments": [
   {
@@ -7,14 +7,16 @@
    "name": "EUR/USD",
    "type": "forex",
    "sub": "",
-   "price": 1.07619,
-   "chg1d": 0.0,
-   "chg5d": -0.55,
-   "composite": -54.5,
+   "price": 1.07446,
+   "chg1d": -0.37,
+   "chg5d": -1.17,
+   "composite": -43.9,
    "bias": "Strong bearish",
-   "confidence": 56,
+   "confidence": 44,
    "coverage": "9/9 factors live",
-   "supports": [],
+   "supports": [
+    "Treasury and real yields"
+   ],
    "headwinds": [
     "US dollar trend",
     "Price trend and momentum"
@@ -23,18 +25,18 @@
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": 0.0,
+     "score": 1.5,
      "weight": 1.0,
      "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -50,7 +52,7 @@
      "score": -2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -58,7 +60,7 @@
      "score": -2.0,
      "weight": 0.75,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -74,7 +76,7 @@
      "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "rates",
@@ -82,7 +84,7 @@
      "score": -1,
      "weight": 2.0,
      "ok": true,
-     "detail": "Short rates: EUR 2.50% vs USD 4.14% (-1.64 pts). Higher carry favours the first currency. The 10-year spread (EUR minus USD) moved +38bp in about 3 months."
+     "detail": "Short rates: EUR 2.50% vs USD 4.14% (-1.64 pts). Higher carry favours the first currency. The 10-year spread (EUR minus USD) moved +43bp in about 3 months."
     },
     {
      "key": "trend",
@@ -90,26 +92,27 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.4%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.3%."
     }
    ],
-   "expected": -45.8,
-   "expected_bias": "Strong bearish"
+   "expected": -34.8,
+   "expected_bias": "Bearish"
   },
   {
    "symbol": "GBPUSD=X",
    "name": "GBP/USD",
    "type": "forex",
    "sub": "",
-   "price": 1.28761,
-   "chg1d": -0.24,
-   "chg5d": -0.84,
-   "composite": -36.5,
-   "bias": "Strong bearish",
-   "confidence": 44,
+   "price": 1.28434,
+   "chg1d": -0.57,
+   "chg5d": -1.19,
+   "composite": -26.2,
+   "bias": "Bearish",
+   "confidence": 33,
    "coverage": "9/9 factors live",
    "supports": [
-    "Interest-rate differential"
+    "Interest-rate differential",
+    "Treasury and real yields"
    ],
    "headwinds": [
     "US dollar trend",
@@ -119,18 +122,18 @@
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": 0.0,
+     "score": 1.5,
      "weight": 1.0,
      "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -146,7 +149,7 @@
      "score": -2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -154,7 +157,7 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -170,7 +173,7 @@
      "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "rates",
@@ -178,7 +181,7 @@
      "score": 1,
      "weight": 2.0,
      "ok": true,
-     "detail": "Short rates: GBP 3.99% vs USD 4.14% (-0.15 pts). Higher carry favours the first currency. The 10-year spread (GBP minus USD) moved +44bp in about 3 months."
+     "detail": "Short rates: GBP 3.99% vs USD 4.14% (-0.15 pts). Higher carry favours the first currency. The 10-year spread (GBP minus USD) moved +49bp in about 3 months."
     },
     {
      "key": "trend",
@@ -189,7 +192,7 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.6%."
     }
    ],
-   "expected": -27.9,
+   "expected": -12.5,
    "expected_bias": "Bearish"
   },
   {
@@ -197,36 +200,37 @@
    "name": "USD/JPY",
    "type": "forex",
    "sub": "",
-   "price": 161.9,
-   "chg1d": 0.21,
-   "chg5d": 0.72,
-   "composite": 53.3,
+   "price": 161.89,
+   "chg1d": 0.3,
+   "chg5d": 0.97,
+   "composite": 42.5,
    "bias": "Strong bullish",
-   "confidence": 44,
+   "confidence": 33,
    "coverage": "9/9 factors live",
    "supports": [
     "US dollar trend",
     "Interest-rate differential"
    ],
    "headwinds": [
+    "Treasury and real yields",
     "Risk appetite"
    ],
    "factors": [
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": 0.67,
+     "score": -0.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Inverse effect on this instrument. Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": -0.0,
+     "score": -1.5,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. 10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "Inverse effect on this instrument. 10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -242,7 +246,7 @@
      "score": 2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "Inverse effect on this instrument. DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -250,7 +254,7 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -266,7 +270,7 @@
      "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "Inverse effect on this instrument. High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "Inverse effect on this instrument. High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "rates",
@@ -274,7 +278,7 @@
      "score": 2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "Short rates: USD 4.14% vs JPY 0.30% (+3.84 pts). Higher carry favours the first currency. The 10-year spread (USD minus JPY) moved +0bp in about 3 months. Rate data is up to 1109 days old."
+     "detail": "Short rates: USD 4.14% vs JPY 0.30% (+3.84 pts). Higher carry favours the first currency. The 10-year spread (USD minus JPY) moved -4bp in about 3 months. Rate data is up to 1110 days old."
     },
     {
      "key": "trend",
@@ -282,26 +286,27 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +1.3%."
+     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +1.5%."
     }
    ],
-   "expected": 44.3,
-   "expected_bias": "Strong bullish"
+   "expected": 31.9,
+   "expected_bias": "Bullish"
   },
   {
    "symbol": "AUDUSD=X",
    "name": "AUD/USD",
    "type": "forex",
    "sub": "",
-   "price": 0.64897,
-   "chg1d": -0.05,
-   "chg5d": -1.47,
-   "composite": -40.5,
-   "bias": "Strong bearish",
-   "confidence": 44,
+   "price": 0.64475,
+   "chg1d": -1.16,
+   "chg5d": -2.01,
+   "composite": -30.8,
+   "bias": "Bearish",
+   "confidence": 33,
    "coverage": "9/9 factors live",
    "supports": [
-    "Interest-rate differential"
+    "Interest-rate differential",
+    "Treasury and real yields"
    ],
    "headwinds": [
     "US dollar trend",
@@ -311,18 +316,18 @@
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": 0.0,
+     "score": 1.5,
      "weight": 1.0,
      "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -338,7 +343,7 @@
      "score": -2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -346,7 +351,7 @@
      "score": -2.0,
      "weight": 1.7,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -362,7 +367,7 @@
      "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "rates",
@@ -370,7 +375,7 @@
      "score": 1,
      "weight": 2.0,
      "ok": true,
-     "detail": "Short rates: AUD 4.60% vs USD 4.14% (+0.46 pts). Higher carry favours the first currency. The 10-year spread (AUD minus USD) moved +38bp in about 3 months. Rate data is up to 74 days old."
+     "detail": "Short rates: AUD 4.60% vs USD 4.14% (+0.46 pts). Higher carry favours the first currency. The 10-year spread (AUD minus USD) moved +43bp in about 3 months. Rate data is up to 75 days old."
     },
     {
      "key": "trend",
@@ -381,7 +386,7 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move -4.3%."
     }
    ],
-   "expected": -32.5,
+   "expected": -22.5,
    "expected_bias": "Bearish"
   },
   {
@@ -389,15 +394,16 @@
    "name": "NZD/USD",
    "type": "forex",
    "sub": "",
-   "price": 0.53686,
-   "chg1d": 0.36,
-   "chg5d": -0.18,
-   "composite": -39.4,
-   "bias": "Strong bearish",
-   "confidence": 44,
+   "price": 0.53527,
+   "chg1d": -0.65,
+   "chg5d": -0.86,
+   "composite": -29.5,
+   "bias": "Bearish",
+   "confidence": 33,
    "coverage": "9/9 factors live",
    "supports": [
-    "Interest-rate differential"
+    "Interest-rate differential",
+    "Treasury and real yields"
    ],
    "headwinds": [
     "US dollar trend",
@@ -407,18 +413,18 @@
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": 0.0,
+     "score": 1.5,
      "weight": 1.0,
      "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -434,7 +440,7 @@
      "score": -2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -442,7 +448,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -458,7 +464,7 @@
      "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "rates",
@@ -466,7 +472,7 @@
      "score": 1,
      "weight": 2.0,
      "ok": true,
-     "detail": "Short rates: NZD 4.33% vs USD 4.14% (+0.19 pts). Higher carry favours the first currency. The 10-year spread (NZD minus USD) moved +43bp in about 3 months. Rate data is up to 743 days old."
+     "detail": "Short rates: NZD 4.33% vs USD 4.14% (+0.19 pts). Higher carry favours the first currency. The 10-year spread (NZD minus USD) moved +48bp in about 3 months. Rate data is up to 744 days old."
     },
     {
      "key": "trend",
@@ -474,10 +480,10 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.9%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.7%."
     }
    ],
-   "expected": -31.2,
+   "expected": -16.4,
    "expected_bias": "Bearish"
   },
   {
@@ -485,36 +491,37 @@
    "name": "USD/CAD",
    "type": "forex",
    "sub": "",
-   "price": 1.4406,
-   "chg1d": -0.01,
+   "price": 1.4427,
+   "chg1d": 0.33,
    "chg5d": 1.24,
-   "composite": 28.4,
-   "bias": "Bullish",
-   "confidence": 44,
+   "composite": 11.2,
+   "bias": "Neutral",
+   "confidence": 33,
    "coverage": "9/9 factors live",
    "supports": [
     "US dollar trend",
-    "Price trend and momentum"
+    "Risk appetite"
    ],
    "headwinds": [
-    "Interest-rate differential"
+    "Interest-rate differential",
+    "Treasury and real yields"
    ],
    "factors": [
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": 0.67,
+     "score": -0.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Inverse effect on this instrument. Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": -0.0,
+     "score": -1.5,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. 10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "Inverse effect on this instrument. 10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -530,7 +537,7 @@
      "score": 2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "Inverse effect on this instrument. DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -538,7 +545,7 @@
      "score": 2.0,
      "weight": 1.2,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -554,7 +561,7 @@
      "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "Inverse effect on this instrument. High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "Inverse effect on this instrument. High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "rates",
@@ -562,55 +569,56 @@
      "score": -2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "Short rates: USD 4.14% vs CAD 5.25% (-1.11 pts). Higher carry favours the first currency. The 10-year spread (USD minus CAD) moved -36bp in about 3 months. Rate data is up to 1109 days old."
+     "detail": "Short rates: USD 4.14% vs CAD 5.25% (-1.11 pts). Higher carry favours the first currency. The 10-year spread (USD minus CAD) moved -41bp in about 3 months. Rate data is up to 1110 days old."
     },
     {
      "key": "trend",
      "name": "Price trend and momentum",
-     "score": 2.0,
+     "score": 1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +1.0%."
+     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +0.9%."
     }
    ],
-   "expected": 18.9,
-   "expected_bias": "Bullish"
+   "expected": -6.9,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "USDCHF=X",
    "name": "USD/CHF",
    "type": "forex",
    "sub": "",
-   "price": 0.86462,
-   "chg1d": -0.05,
-   "chg5d": 1.29,
-   "composite": 53.3,
+   "price": 0.86802,
+   "chg1d": 0.63,
+   "chg5d": 1.84,
+   "composite": 42.5,
    "bias": "Strong bullish",
-   "confidence": 44,
+   "confidence": 33,
    "coverage": "9/9 factors live",
    "supports": [
     "US dollar trend",
     "Interest-rate differential"
    ],
    "headwinds": [
+    "Treasury and real yields",
     "Risk appetite"
    ],
    "factors": [
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": 0.67,
+     "score": -0.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Inverse effect on this instrument. Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": -0.0,
+     "score": -1.5,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. 10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "Inverse effect on this instrument. 10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -626,7 +634,7 @@
      "score": 2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "Inverse effect on this instrument. DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -634,7 +642,7 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -650,7 +658,7 @@
      "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "Inverse effect on this instrument. High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "Inverse effect on this instrument. High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "rates",
@@ -658,7 +666,7 @@
      "score": 2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "Short rates: USD 4.14% vs CHF -0.33% (+4.47 pts). Higher carry favours the first currency. The 10-year spread (USD minus CHF) moved -6bp in about 3 months. Rate data is up to 74 days old."
+     "detail": "Short rates: USD 4.14% vs CHF -0.33% (+4.47 pts). Higher carry favours the first currency. The 10-year spread (USD minus CHF) moved -11bp in about 3 months. Rate data is up to 75 days old."
     },
     {
      "key": "trend",
@@ -666,20 +674,20 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +3.0%."
+     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +3.4%."
     }
    ],
-   "expected": 44.3,
-   "expected_bias": "Strong bullish"
+   "expected": 28.1,
+   "expected_bias": "Bullish"
   },
   {
    "symbol": "EURJPY=X",
    "name": "EUR/JPY",
    "type": "forex",
    "sub": "",
-   "price": 174.18,
-   "chg1d": 0.18,
-   "chg5d": 0.14,
+   "price": 173.89,
+   "chg1d": -0.1,
+   "chg5d": -0.23,
    "composite": 0.0,
    "bias": "Neutral",
    "confidence": 0,
@@ -698,7 +706,7 @@
      "score": -2.0,
      "weight": 1.25,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "rates",
@@ -706,7 +714,55 @@
      "score": 2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "Short rates: EUR 2.50% vs JPY 0.30% (+2.20 pts). Higher carry favours the first currency. The 10-year spread (EUR minus JPY) moved +38bp in about 3 months. Rate data is up to 1109 days old."
+     "detail": "Short rates: EUR 2.50% vs JPY 0.30% (+2.20 pts). Higher carry favours the first currency. The 10-year spread (EUR minus JPY) moved +38bp in about 3 months. Rate data is up to 1110 days old."
+    },
+    {
+     "key": "trend",
+     "name": "Price trend and momentum",
+     "score": -1.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -0.9%."
+    }
+   ],
+   "expected": 7.9,
+   "expected_bias": "Neutral"
+  },
+  {
+   "symbol": "GBPJPY=X",
+   "name": "GBP/JPY",
+   "type": "forex",
+   "sub": "",
+   "price": 207.92,
+   "chg1d": -0.27,
+   "chg5d": -0.22,
+   "composite": -5.0,
+   "bias": "Neutral",
+   "confidence": 67,
+   "coverage": "3/3 factors live",
+   "supports": [
+    "Interest-rate differential"
+   ],
+   "headwinds": [
+    "Risk appetite",
+    "Price trend and momentum"
+   ],
+   "factors": [
+    {
+     "key": "risk",
+     "name": "Risk appetite",
+     "score": -2.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
+    },
+    {
+     "key": "rates",
+     "name": "Interest-rate differential",
+     "score": 2.0,
+     "weight": 2.0,
+     "ok": true,
+     "detail": "Short rates: GBP 3.99% vs JPY 0.30% (+3.69 pts). Higher carry favours the first currency. The 10-year spread (GBP minus JPY) moved +44bp in about 3 months. Rate data is up to 1110 days old."
     },
     {
      "key": "trend",
@@ -717,65 +773,17 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.1%."
     }
    ],
-   "expected": 0.0,
+   "expected": -5.0,
    "expected_bias": "Neutral"
-  },
-  {
-   "symbol": "GBPJPY=X",
-   "name": "GBP/JPY",
-   "type": "forex",
-   "sub": "",
-   "price": 208.45,
-   "chg1d": -0.04,
-   "chg5d": -0.12,
-   "composite": -20.0,
-   "bias": "Bearish",
-   "confidence": 67,
-   "coverage": "3/3 factors live",
-   "supports": [
-    "Interest-rate differential"
-   ],
-   "headwinds": [
-    "Price trend and momentum",
-    "Risk appetite"
-   ],
-   "factors": [
-    {
-     "key": "risk",
-     "name": "Risk appetite",
-     "score": -2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
-    },
-    {
-     "key": "rates",
-     "name": "Interest-rate differential",
-     "score": 2.0,
-     "weight": 2.0,
-     "ok": true,
-     "detail": "Short rates: GBP 3.99% vs JPY 0.30% (+3.69 pts). Higher carry favours the first currency. The 10-year spread (GBP minus JPY) moved +44bp in about 3 months. Rate data is up to 1109 days old."
-    },
-    {
-     "key": "trend",
-     "name": "Price trend and momentum",
-     "score": -2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.3%."
-    }
-   ],
-   "expected": -35.0,
-   "expected_bias": "Strong bearish"
   },
   {
    "symbol": "EURGBP=X",
    "name": "EUR/GBP",
    "type": "forex",
    "sub": "",
-   "price": 0.83553,
-   "chg1d": 0.22,
-   "chg5d": 0.26,
+   "price": 0.83635,
+   "chg1d": 0.17,
+   "chg5d": 0.0,
    "composite": -40.0,
    "bias": "Strong bearish",
    "confidence": 67,
@@ -794,7 +802,7 @@
      "score": 2.0,
      "weight": 0.25,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "rates",
@@ -810,7 +818,7 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +0.2%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +0.3%."
     }
    ],
    "expected": -40.0,
@@ -821,14 +829,15 @@
    "name": "Gold",
    "type": "commodity",
    "sub": "precious",
-   "price": 3722.7,
-   "chg1d": -0.56,
-   "chg5d": -1.64,
-   "composite": -16.7,
-   "bias": "Bearish",
-   "confidence": 33,
+   "price": 3728.5,
+   "chg1d": 1.05,
+   "chg5d": -1.81,
+   "composite": 2.4,
+   "bias": "Neutral",
+   "confidence": 22,
    "coverage": "9/9 factors live",
    "supports": [
+    "Treasury and real yields",
     "Risk appetite"
    ],
    "headwinds": [
@@ -839,18 +848,18 @@
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": 0.0,
+     "score": 1.5,
      "weight": 2.0,
      "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -866,7 +875,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -874,7 +883,7 @@
      "score": 2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -890,7 +899,7 @@
      "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "Inverse effect on this instrument. High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "Inverse effect on this instrument. High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -906,47 +915,48 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -4.2%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -3.2%."
     }
    ],
-   "expected": 2.3,
-   "expected_bias": "Neutral"
+   "expected": 27.4,
+   "expected_bias": "Bullish"
   },
   {
    "symbol": "SI=F",
    "name": "Silver",
    "type": "commodity",
    "sub": "precious",
-   "price": 43.13,
-   "chg1d": -0.37,
-   "chg5d": -3.37,
-   "composite": -23.8,
-   "bias": "Bearish",
-   "confidence": 33,
+   "price": 42.98,
+   "chg1d": 3.0,
+   "chg5d": -4.33,
+   "composite": 2.4,
+   "bias": "Neutral",
+   "confidence": 22,
    "coverage": "9/9 factors live",
    "supports": [
+    "Treasury and real yields",
     "Risk appetite"
    ],
    "headwinds": [
-    "Price trend and momentum",
-    "US dollar trend"
+    "US dollar trend",
+    "Price trend and momentum"
    ],
    "factors": [
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": 0.0,
+     "score": 1.5,
      "weight": 2.0,
      "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -962,7 +972,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -970,7 +980,7 @@
      "score": 2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -986,7 +996,7 @@
      "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "Inverse effect on this instrument. High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "Inverse effect on this instrument. High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -999,28 +1009,29 @@
     {
      "key": "trend",
      "name": "Price trend and momentum",
-     "score": -2.0,
+     "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -12.0%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -8.1%."
     }
    ],
-   "expected": -8.3,
-   "expected_bias": "Neutral"
+   "expected": 31.0,
+   "expected_bias": "Bullish"
   },
   {
    "symbol": "PL=F",
    "name": "Platinum",
    "type": "commodity",
    "sub": "precious",
-   "price": 1277.5,
-   "chg1d": -0.83,
-   "chg5d": -5.02,
-   "composite": -23.8,
-   "bias": "Bearish",
-   "confidence": 33,
+   "price": 1291.4,
+   "chg1d": 2.11,
+   "chg5d": -2.86,
+   "composite": -4.8,
+   "bias": "Neutral",
+   "confidence": 22,
    "coverage": "9/9 factors live",
    "supports": [
+    "Treasury and real yields",
     "Risk appetite"
    ],
    "headwinds": [
@@ -1031,18 +1042,18 @@
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": 0.0,
+     "score": 1.5,
      "weight": 2.0,
      "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -1058,7 +1069,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -1066,7 +1077,7 @@
      "score": 2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -1082,7 +1093,7 @@
      "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "Inverse effect on this instrument. High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "Inverse effect on this instrument. High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1098,25 +1109,27 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -14.2%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -10.8%."
     }
    ],
-   "expected": -8.3,
-   "expected_bias": "Neutral"
+   "expected": 20.2,
+   "expected_bias": "Bullish"
   },
   {
    "symbol": "HG=F",
    "name": "Copper",
    "type": "commodity",
    "sub": "industrial",
-   "price": 5.3885,
-   "chg1d": -0.01,
-   "chg5d": -1.47,
-   "composite": -66.7,
+   "price": 5.307,
+   "chg1d": 1.38,
+   "chg5d": -3.55,
+   "composite": -61.3,
    "bias": "Strong bearish",
-   "confidence": 50,
+   "confidence": 40,
    "coverage": "10/10 factors live",
-   "supports": [],
+   "supports": [
+    "Treasury and real yields"
+   ],
    "headwinds": [
     "Global growth (stocks, China, copper)",
     "Price trend and momentum"
@@ -1125,18 +1138,18 @@
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": 0.0,
+     "score": 1.5,
      "weight": 0.5,
      "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -1152,7 +1165,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -1160,7 +1173,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1184,7 +1197,7 @@
      "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1200,10 +1213,10 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -11.4%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -11.5%."
     }
    ],
-   "expected": -62.0,
+   "expected": -53.8,
    "expected_bias": "Strong bearish"
   },
   {
@@ -1211,12 +1224,12 @@
    "name": "WTI crude oil",
    "type": "commodity",
    "sub": "energy",
-   "price": 77.93,
-   "chg1d": 0.95,
-   "chg5d": -4.49,
-   "composite": -70.8,
+   "price": 76.91,
+   "chg1d": -0.79,
+   "chg5d": -6.54,
+   "composite": -68.8,
    "bias": "Strong bearish",
-   "confidence": 62,
+   "confidence": 50,
    "coverage": "8/8 factors live",
    "supports": [],
    "headwinds": [
@@ -1227,10 +1240,10 @@
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "usd",
@@ -1238,7 +1251,7 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -1246,7 +1259,7 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1270,7 +1283,7 @@
      "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1286,10 +1299,10 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -12.0%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -10.3%."
     }
    ],
-   "expected": -73.4,
+   "expected": -70.4,
    "expected_bias": "Strong bearish"
   },
   {
@@ -1297,12 +1310,12 @@
    "name": "Brent crude oil",
    "type": "commodity",
    "sub": "energy",
-   "price": 85.59,
-   "chg1d": 0.97,
-   "chg5d": -4.78,
-   "composite": -70.8,
+   "price": 82.45,
+   "chg1d": -2.75,
+   "chg5d": -9.15,
+   "composite": -68.8,
    "bias": "Strong bearish",
-   "confidence": 62,
+   "confidence": 50,
    "coverage": "8/8 factors live",
    "supports": [],
    "headwinds": [
@@ -1313,10 +1326,10 @@
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "usd",
@@ -1324,7 +1337,7 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -1332,7 +1345,7 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1356,7 +1369,7 @@
      "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1372,10 +1385,10 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -10.7%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -10.8%."
     }
    ],
-   "expected": -73.4,
+   "expected": -70.4,
    "expected_bias": "Strong bearish"
   },
   {
@@ -1383,12 +1396,12 @@
    "name": "Natural gas",
    "type": "commodity",
    "sub": "energy",
-   "price": 3.888,
-   "chg1d": -2.09,
-   "chg5d": 11.82,
-   "composite": -33.3,
+   "price": 3.895,
+   "chg1d": -1.12,
+   "chg5d": 7.98,
+   "composite": -31.2,
    "bias": "Bearish",
-   "confidence": 50,
+   "confidence": 38,
    "coverage": "8/8 factors live",
    "supports": [
     "Price trend and momentum"
@@ -1401,10 +1414,10 @@
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "usd",
@@ -1412,7 +1425,7 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -1420,7 +1433,7 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1444,7 +1457,7 @@
      "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1460,10 +1473,10 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +20.4%."
+     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +24.8%."
     }
    ],
-   "expected": -31.2,
+   "expected": -28.0,
    "expected_bias": "Bearish"
   },
   {
@@ -1471,9 +1484,9 @@
    "name": "Wheat",
    "type": "commodity",
    "sub": "agri",
-   "price": 560.5,
-   "chg1d": 4.82,
-   "chg5d": 1.4,
+   "price": 554.0,
+   "chg1d": 4.78,
+   "chg5d": 0.14,
    "composite": -100.0,
    "bias": "Strong bearish",
    "confidence": 100,
@@ -1490,7 +1503,7 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -1498,7 +1511,7 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1514,7 +1527,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -5.5%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -5.6%."
     }
    ],
    "expected": -100,
@@ -1525,9 +1538,9 @@
    "name": "Corn",
    "type": "commodity",
    "sub": "agri",
-   "price": 442.75,
-   "chg1d": 3.63,
-   "chg5d": -0.11,
+   "price": 446.25,
+   "chg1d": 4.94,
+   "chg5d": 2.12,
    "composite": -78.6,
    "bias": "Strong bearish",
    "confidence": 100,
@@ -1544,7 +1557,7 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -1552,7 +1565,7 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1571,7 +1584,7 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move -0.6%."
     }
    ],
-   "expected": -89.3,
+   "expected": -78.6,
    "expected_bias": "Strong bearish"
   },
   {
@@ -1579,9 +1592,9 @@
    "name": "Soybeans",
    "type": "commodity",
    "sub": "agri",
-   "price": 1258.75,
-   "chg1d": -0.44,
-   "chg5d": 0.32,
+   "price": 1245.25,
+   "chg1d": -0.7,
+   "chg5d": -1.52,
    "composite": -35.7,
    "bias": "Strong bearish",
    "confidence": 75,
@@ -1600,7 +1613,7 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -1608,7 +1621,7 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1635,14 +1648,16 @@
    "name": "Nasdaq 100 futures",
    "type": "index",
    "sub": "growth",
-   "price": 26343.0,
-   "chg1d": 0.08,
-   "chg5d": -0.56,
-   "composite": -32.8,
+   "price": 26382.0,
+   "chg1d": 1.52,
+   "chg5d": -1.24,
+   "composite": -19.0,
    "bias": "Bearish",
-   "confidence": 50,
+   "confidence": 40,
    "coverage": "10/10 factors live",
-   "supports": [],
+   "supports": [
+    "Treasury and real yields"
+   ],
    "headwinds": [
     "Risk appetite",
     "Global growth (stocks, China, copper)"
@@ -1651,18 +1666,18 @@
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": 0.0,
+     "score": 1.5,
      "weight": 2.0,
      "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -1678,7 +1693,7 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -1686,7 +1701,7 @@
      "score": -2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1710,7 +1725,7 @@
      "score": 0,
      "weight": 2.0,
      "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1726,25 +1741,27 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -6.0%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -3.3%."
     }
    ],
-   "expected": -21.6,
-   "expected_bias": "Bearish"
+   "expected": -0.9,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "ES=F",
    "name": "S&P 500 futures",
    "type": "index",
    "sub": "broad",
-   "price": 7146.25,
-   "chg1d": 1.1,
-   "chg5d": -1.18,
-   "composite": -41.4,
-   "bias": "Strong bearish",
-   "confidence": 50,
+   "price": 7088.25,
+   "chg1d": 1.38,
+   "chg5d": -2.39,
+   "composite": -30.2,
+   "bias": "Bearish",
+   "confidence": 40,
    "coverage": "10/10 factors live",
-   "supports": [],
+   "supports": [
+    "Treasury and real yields"
+   ],
    "headwinds": [
     "Risk appetite",
     "Price trend and momentum"
@@ -1753,18 +1770,18 @@
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": 0.0,
+     "score": 1.5,
      "weight": 1.5,
      "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -1780,7 +1797,7 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -1788,7 +1805,7 @@
      "score": -2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1812,7 +1829,7 @@
      "score": 0,
      "weight": 2.0,
      "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1828,10 +1845,10 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -5.8%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -4.7%."
     }
    ],
-   "expected": -34.5,
+   "expected": -15.2,
    "expected_bias": "Bearish"
   },
   {
@@ -1839,14 +1856,16 @@
    "name": "Dow Jones futures",
    "type": "index",
    "sub": "value",
-   "price": 49553.0,
-   "chg1d": 1.06,
-   "chg5d": -1.84,
-   "composite": -43.2,
+   "price": 49192.0,
+   "chg1d": 1.31,
+   "chg5d": -3.13,
+   "composite": -35.2,
    "bias": "Strong bearish",
-   "confidence": 50,
+   "confidence": 40,
    "coverage": "10/10 factors live",
-   "supports": [],
+   "supports": [
+    "Treasury and real yields"
+   ],
    "headwinds": [
     "Global growth (stocks, China, copper)",
     "Price trend and momentum"
@@ -1855,18 +1874,18 @@
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": 0.0,
+     "score": 1.5,
      "weight": 1.0,
      "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -1882,7 +1901,7 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -1890,7 +1909,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1914,7 +1933,7 @@
      "score": 0,
      "weight": 2.0,
      "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1930,25 +1949,27 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -5.5%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -4.8%."
     }
    ],
-   "expected": -38.9,
-   "expected_bias": "Strong bearish"
+   "expected": -24.1,
+   "expected_bias": "Bearish"
   },
   {
    "symbol": "RTY=F",
    "name": "Russell 2000 futures",
    "type": "index",
    "sub": "small",
-   "price": 2677.2,
-   "chg1d": 1.16,
-   "chg5d": -1.9,
-   "composite": -35.0,
-   "bias": "Strong bearish",
-   "confidence": 50,
+   "price": 2653.3,
+   "chg1d": 1.15,
+   "chg5d": -2.43,
+   "composite": -21.7,
+   "bias": "Bearish",
+   "confidence": 40,
    "coverage": "10/10 factors live",
-   "supports": [],
+   "supports": [
+    "Treasury and real yields"
+   ],
    "headwinds": [
     "Global growth (stocks, China, copper)",
     "Risk appetite"
@@ -1957,18 +1978,18 @@
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": 0.0,
+     "score": 1.5,
      "weight": 2.0,
      "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -1984,7 +2005,7 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -1992,7 +2013,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2016,7 +2037,7 @@
      "score": 0,
      "weight": 2.0,
      "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -2032,47 +2053,45 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -4.3%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -3.6%."
     }
    ],
-   "expected": -24.1,
-   "expected_bias": "Bearish"
+   "expected": -1.7,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "ZN=F",
    "name": "10-year T-note futures",
    "type": "bond",
    "sub": "",
-   "price": 106.75,
-   "chg1d": -0.09,
-   "chg5d": 0.56,
-   "composite": 17.1,
-   "bias": "Bullish",
-   "confidence": 38,
+   "price": 106.98,
+   "chg1d": -0.03,
+   "chg5d": 0.81,
+   "composite": 40.0,
+   "bias": "Strong bullish",
+   "confidence": 50,
    "coverage": "8/8 factors live",
    "supports": [
-    "Risk appetite",
-    "Price trend and momentum"
+    "Treasury and real yields",
+    "Risk appetite"
    ],
-   "headwinds": [
-    "Fed policy and rate expectations"
-   ],
+   "headwinds": [],
    "factors": [
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": 0.0,
+     "score": 1.5,
      "weight": 2.0,
      "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -2088,7 +2107,7 @@
      "score": 2.0,
      "weight": 0.75,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2112,7 +2131,7 @@
      "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "Inverse effect on this instrument. High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "trend",
@@ -2123,7 +2142,7 @@
      "detail": "Price is above its 50-day and below its 200-day average; 20-day move +1.5%."
     }
    ],
-   "expected": 40.0,
+   "expected": 74.3,
    "expected_bias": "Strong bullish"
   },
   {
@@ -2131,36 +2150,34 @@
    "name": "30-year T-bond futures",
    "type": "bond",
    "sub": "",
-   "price": 108.03,
-   "chg1d": -0.35,
-   "chg5d": 1.02,
-   "composite": 17.1,
-   "bias": "Bullish",
-   "confidence": 38,
+   "price": 108.28,
+   "chg1d": -0.4,
+   "chg5d": 1.23,
+   "composite": 40.0,
+   "bias": "Strong bullish",
+   "confidence": 50,
    "coverage": "8/8 factors live",
    "supports": [
-    "Risk appetite",
-    "Price trend and momentum"
+    "Treasury and real yields",
+    "Risk appetite"
    ],
-   "headwinds": [
-    "Fed policy and rate expectations"
-   ],
+   "headwinds": [],
    "factors": [
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": 0.0,
+     "score": 1.5,
      "weight": 2.0,
      "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -2176,7 +2193,7 @@
      "score": 2.0,
      "weight": 0.75,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2200,7 +2217,7 @@
      "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "Inverse effect on this instrument. High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "trend",
@@ -2211,7 +2228,7 @@
      "detail": "Price is above its 50-day and below its 200-day average; 20-day move +2.6%."
     }
    ],
-   "expected": 40.0,
+   "expected": 74.3,
    "expected_bias": "Strong bullish"
   },
   {
@@ -2219,15 +2236,16 @@
    "name": "Bitcoin",
    "type": "crypto",
    "sub": "",
-   "price": 46797.4,
-   "chg1d": -1.66,
-   "chg5d": -7.19,
-   "composite": -25.0,
+   "price": 45073.27,
+   "chg1d": -1.36,
+   "chg5d": -3.85,
+   "composite": -16.1,
    "bias": "Bearish",
-   "confidence": 45,
+   "confidence": 36,
    "coverage": "11/11 factors live",
    "supports": [
-    "Crypto sentiment"
+    "Crypto sentiment",
+    "Treasury and real yields"
    ],
    "headwinds": [
     "Price trend and momentum",
@@ -2237,18 +2255,18 @@
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": 0.0,
+     "score": 1.5,
      "weight": 1.0,
      "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -2264,7 +2282,7 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -2272,7 +2290,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2288,7 +2306,7 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Crypto Fear and Greed 6. Extreme fear counts as a contrarian positive, extreme greed as a negative."
+     "detail": "Crypto Fear and Greed 5. Extreme fear counts as a contrarian positive, extreme greed as a negative."
     },
     {
      "key": "liquidity",
@@ -2304,7 +2322,7 @@
      "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -2320,26 +2338,27 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -21.7%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -25.3%."
     }
    ],
-   "expected": -16.9,
-   "expected_bias": "Bearish"
+   "expected": -3.6,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "type": "crypto",
    "sub": "",
-   "price": 1450.1,
-   "chg1d": -1.32,
-   "chg5d": -3.94,
-   "composite": -32.3,
+   "price": 1378.67,
+   "chg1d": -0.34,
+   "chg5d": -4.79,
+   "composite": -24.2,
    "bias": "Bearish",
-   "confidence": 50,
+   "confidence": 42,
    "coverage": "12/12 factors live",
    "supports": [
-    "Crypto sentiment"
+    "Crypto sentiment",
+    "Treasury and real yields"
    ],
    "headwinds": [
     "Price trend and momentum",
@@ -2349,18 +2368,18 @@
     {
      "key": "policy",
      "name": "Fed policy and rate expectations",
-     "score": -0.67,
+     "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
     },
     {
      "key": "yields",
      "name": "Treasury and real yields",
-     "score": 0.0,
+     "score": 1.5,
      "weight": 1.0,
      "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -2376,7 +2395,7 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
@@ -2384,7 +2403,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2400,7 +2419,7 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Crypto Fear and Greed 6. Extreme fear counts as a contrarian positive, extreme greed as a negative."
+     "detail": "Crypto Fear and Greed 5. Extreme fear counts as a contrarian positive, extreme greed as a negative."
     },
     {
      "key": "btc",
@@ -2424,367 +2443,7 @@
      "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
-    },
-    {
-     "key": "fci",
-     "name": "Financial conditions (Chicago Fed index)",
-     "score": 0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "Chicago Fed index -0.42, +0.12 in 13 weeks. Below zero is looser than average. Positive means easier conditions."
-    },
-    {
-     "key": "trend",
-     "name": "Price trend and momentum",
-     "score": -2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -13.6%."
-    }
-   ],
-   "expected": -25.0,
-   "expected_bias": "Bearish"
-  },
-  {
-   "symbol": "SOL-USD",
-   "name": "Solana",
-   "type": "crypto",
-   "sub": "",
-   "price": 57.14,
-   "chg1d": -0.58,
-   "chg5d": -8.41,
-   "composite": -32.3,
-   "bias": "Bearish",
-   "confidence": 50,
-   "coverage": "12/12 factors live",
-   "supports": [
-    "Crypto sentiment"
-   ],
-   "headwinds": [
-    "Price trend and momentum",
-    "Bitcoin lead"
-   ],
-   "factors": [
-    {
-     "key": "policy",
-     "name": "Fed policy and rate expectations",
-     "score": -0.67,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
-    },
-    {
-     "key": "yields",
-     "name": "Treasury and real yields",
-     "score": 0.0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
-    },
-    {
-     "key": "macro",
-     "name": "Inflation and jobs data",
-     "score": 0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "CPI 3.7% y/y (+0.02pt vs 3m ago); PCE 3.8% y/y (+0.47pt vs 3m ago); NFP 3m avg +47k; unemployment 4.0% (-0.1pt in 3m). Hot data = hawkish = bearish; soft data = dovish = bullish."
-    },
-    {
-     "key": "usd",
-     "name": "US dollar trend",
-     "score": -2.0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
-    },
-    {
-     "key": "risk",
-     "name": "Risk appetite",
-     "score": -2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
-    },
-    {
-     "key": "growth",
-     "name": "Global growth (stocks, China, copper)",
-     "score": -2.0,
-     "weight": 0.5,
-     "ok": true,
-     "detail": "Trend scores: US stocks -2, China stocks -2, copper -2. Positive means stronger global growth."
-    },
-    {
-     "key": "sent",
-     "name": "Crypto sentiment",
-     "score": 2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Crypto Fear and Greed 6. Extreme fear counts as a contrarian positive, extreme greed as a negative."
-    },
-    {
-     "key": "btc",
-     "name": "Bitcoin lead",
-     "score": -2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Bitcoin trend score -2. Altcoins usually follow Bitcoin."
-    },
-    {
-     "key": "liquidity",
-     "name": "Fed liquidity (balance sheet, Treasury cash, reverse repo)",
-     "score": 0,
-     "weight": 2.0,
-     "ok": true,
-     "detail": "Fed net liquidity about 5,875 bn, +0.3% in 13 weeks (balance sheet minus Treasury cash and reverse repo). Positive means easing."
-    },
-    {
-     "key": "credit",
-     "name": "Credit spreads (high-yield)",
-     "score": 0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
-    },
-    {
-     "key": "fci",
-     "name": "Financial conditions (Chicago Fed index)",
-     "score": 0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "Chicago Fed index -0.42, +0.12 in 13 weeks. Below zero is looser than average. Positive means easier conditions."
-    },
-    {
-     "key": "trend",
-     "name": "Price trend and momentum",
-     "score": -2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -17.9%."
-    }
-   ],
-   "expected": -25.0,
-   "expected_bias": "Bearish"
-  },
-  {
-   "symbol": "XRP-USD",
-   "name": "XRP",
-   "type": "crypto",
-   "sub": "",
-   "price": 0.7749,
-   "chg1d": -1.4,
-   "chg5d": -5.01,
-   "composite": -32.3,
-   "bias": "Bearish",
-   "confidence": 50,
-   "coverage": "12/12 factors live",
-   "supports": [
-    "Crypto sentiment"
-   ],
-   "headwinds": [
-    "Price trend and momentum",
-    "Bitcoin lead"
-   ],
-   "factors": [
-    {
-     "key": "policy",
-     "name": "Fed policy and rate expectations",
-     "score": -0.67,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
-    },
-    {
-     "key": "yields",
-     "name": "Treasury and real yields",
-     "score": 0.0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
-    },
-    {
-     "key": "macro",
-     "name": "Inflation and jobs data",
-     "score": 0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "CPI 3.7% y/y (+0.02pt vs 3m ago); PCE 3.8% y/y (+0.47pt vs 3m ago); NFP 3m avg +47k; unemployment 4.0% (-0.1pt in 3m). Hot data = hawkish = bearish; soft data = dovish = bullish."
-    },
-    {
-     "key": "usd",
-     "name": "US dollar trend",
-     "score": -2.0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
-    },
-    {
-     "key": "risk",
-     "name": "Risk appetite",
-     "score": -2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
-    },
-    {
-     "key": "growth",
-     "name": "Global growth (stocks, China, copper)",
-     "score": -2.0,
-     "weight": 0.5,
-     "ok": true,
-     "detail": "Trend scores: US stocks -2, China stocks -2, copper -2. Positive means stronger global growth."
-    },
-    {
-     "key": "sent",
-     "name": "Crypto sentiment",
-     "score": 2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Crypto Fear and Greed 6. Extreme fear counts as a contrarian positive, extreme greed as a negative."
-    },
-    {
-     "key": "btc",
-     "name": "Bitcoin lead",
-     "score": -2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Bitcoin trend score -2. Altcoins usually follow Bitcoin."
-    },
-    {
-     "key": "liquidity",
-     "name": "Fed liquidity (balance sheet, Treasury cash, reverse repo)",
-     "score": 0,
-     "weight": 2.0,
-     "ok": true,
-     "detail": "Fed net liquidity about 5,875 bn, +0.3% in 13 weeks (balance sheet minus Treasury cash and reverse repo). Positive means easing."
-    },
-    {
-     "key": "credit",
-     "name": "Credit spreads (high-yield)",
-     "score": 0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
-    },
-    {
-     "key": "fci",
-     "name": "Financial conditions (Chicago Fed index)",
-     "score": 0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "Chicago Fed index -0.42, +0.12 in 13 weeks. Below zero is looser than average. Positive means easier conditions."
-    },
-    {
-     "key": "trend",
-     "name": "Price trend and momentum",
-     "score": -2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -16.2%."
-    }
-   ],
-   "expected": -25.0,
-   "expected_bias": "Bearish"
-  },
-  {
-   "symbol": "BNB-USD",
-   "name": "BNB",
-   "type": "crypto",
-   "sub": "",
-   "price": 446.4,
-   "chg1d": -0.69,
-   "chg5d": -2.53,
-   "composite": -32.3,
-   "bias": "Bearish",
-   "confidence": 50,
-   "coverage": "12/12 factors live",
-   "supports": [
-    "Crypto sentiment"
-   ],
-   "headwinds": [
-    "Price trend and momentum",
-    "Bitcoin lead"
-   ],
-   "factors": [
-    {
-     "key": "policy",
-     "name": "Fed policy and rate expectations",
-     "score": -0.67,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month."
-    },
-    {
-     "key": "yields",
-     "name": "Treasury and real yields",
-     "score": 0.0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC."
-    },
-    {
-     "key": "macro",
-     "name": "Inflation and jobs data",
-     "score": 0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "CPI 3.7% y/y (+0.02pt vs 3m ago); PCE 3.8% y/y (+0.47pt vs 3m ago); NFP 3m avg +47k; unemployment 4.0% (-0.1pt in 3m). Hot data = hawkish = bearish; soft data = dovish = bullish."
-    },
-    {
-     "key": "usd",
-     "name": "US dollar trend",
-     "score": -2.0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
-    },
-    {
-     "key": "risk",
-     "name": "Risk appetite",
-     "score": -2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on."
-    },
-    {
-     "key": "growth",
-     "name": "Global growth (stocks, China, copper)",
-     "score": -2.0,
-     "weight": 0.5,
-     "ok": true,
-     "detail": "Trend scores: US stocks -2, China stocks -2, copper -2. Positive means stronger global growth."
-    },
-    {
-     "key": "sent",
-     "name": "Crypto sentiment",
-     "score": 2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Crypto Fear and Greed 6. Extreme fear counts as a contrarian positive, extreme greed as a negative."
-    },
-    {
-     "key": "btc",
-     "name": "Bitcoin lead",
-     "score": -2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Bitcoin trend score -2. Altcoins usually follow Bitcoin."
-    },
-    {
-     "key": "liquidity",
-     "name": "Fed liquidity (balance sheet, Treasury cash, reverse repo)",
-     "score": 0,
-     "weight": 2.0,
-     "ok": true,
-     "detail": "Fed net liquidity about 5,875 bn, +0.3% in 13 weeks (balance sheet minus Treasury cash and reverse repo). Positive means easing."
-    },
-    {
-     "key": "credit",
-     "name": "Credit spreads (high-yield)",
-     "score": 0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -2803,7 +2462,370 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move -18.5%."
     }
    ],
-   "expected": -25.0,
+   "expected": -15.3,
+   "expected_bias": "Bearish"
+  },
+  {
+   "symbol": "SOL-USD",
+   "name": "Solana",
+   "type": "crypto",
+   "sub": "",
+   "price": 55.41,
+   "chg1d": -0.69,
+   "chg5d": -4.27,
+   "composite": -24.2,
+   "bias": "Bearish",
+   "confidence": 42,
+   "coverage": "12/12 factors live",
+   "supports": [
+    "Crypto sentiment",
+    "Treasury and real yields"
+   ],
+   "headwinds": [
+    "Price trend and momentum",
+    "Bitcoin lead"
+   ],
+   "factors": [
+    {
+     "key": "policy",
+     "name": "Fed policy and rate expectations",
+     "score": 0.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
+    },
+    {
+     "key": "yields",
+     "name": "Treasury and real yields",
+     "score": 1.5,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
+    },
+    {
+     "key": "macro",
+     "name": "Inflation and jobs data",
+     "score": 0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "CPI 3.7% y/y (+0.02pt vs 3m ago); PCE 3.8% y/y (+0.47pt vs 3m ago); NFP 3m avg +47k; unemployment 4.0% (-0.1pt in 3m). Hot data = hawkish = bearish; soft data = dovish = bullish."
+    },
+    {
+     "key": "usd",
+     "name": "US dollar trend",
+     "score": -2.0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+    },
+    {
+     "key": "risk",
+     "name": "Risk appetite",
+     "score": -2.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
+    },
+    {
+     "key": "growth",
+     "name": "Global growth (stocks, China, copper)",
+     "score": -2.0,
+     "weight": 0.5,
+     "ok": true,
+     "detail": "Trend scores: US stocks -2, China stocks -2, copper -2. Positive means stronger global growth."
+    },
+    {
+     "key": "sent",
+     "name": "Crypto sentiment",
+     "score": 2.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Crypto Fear and Greed 5. Extreme fear counts as a contrarian positive, extreme greed as a negative."
+    },
+    {
+     "key": "btc",
+     "name": "Bitcoin lead",
+     "score": -2.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Bitcoin trend score -2. Altcoins usually follow Bitcoin."
+    },
+    {
+     "key": "liquidity",
+     "name": "Fed liquidity (balance sheet, Treasury cash, reverse repo)",
+     "score": 0,
+     "weight": 2.0,
+     "ok": true,
+     "detail": "Fed net liquidity about 5,875 bn, +0.3% in 13 weeks (balance sheet minus Treasury cash and reverse repo). Positive means easing."
+    },
+    {
+     "key": "credit",
+     "name": "Credit spreads (high-yield)",
+     "score": 0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+    },
+    {
+     "key": "fci",
+     "name": "Financial conditions (Chicago Fed index)",
+     "score": 0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "Chicago Fed index -0.42, +0.12 in 13 weeks. Below zero is looser than average. Positive means easier conditions."
+    },
+    {
+     "key": "trend",
+     "name": "Price trend and momentum",
+     "score": -2.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -21.3%."
+    }
+   ],
+   "expected": -15.3,
+   "expected_bias": "Bearish"
+  },
+  {
+   "symbol": "XRP-USD",
+   "name": "XRP",
+   "type": "crypto",
+   "sub": "",
+   "price": 0.7436,
+   "chg1d": -0.18,
+   "chg5d": -4.73,
+   "composite": -24.2,
+   "bias": "Bearish",
+   "confidence": 42,
+   "coverage": "12/12 factors live",
+   "supports": [
+    "Crypto sentiment",
+    "Treasury and real yields"
+   ],
+   "headwinds": [
+    "Price trend and momentum",
+    "Bitcoin lead"
+   ],
+   "factors": [
+    {
+     "key": "policy",
+     "name": "Fed policy and rate expectations",
+     "score": 0.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
+    },
+    {
+     "key": "yields",
+     "name": "Treasury and real yields",
+     "score": 1.5,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
+    },
+    {
+     "key": "macro",
+     "name": "Inflation and jobs data",
+     "score": 0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "CPI 3.7% y/y (+0.02pt vs 3m ago); PCE 3.8% y/y (+0.47pt vs 3m ago); NFP 3m avg +47k; unemployment 4.0% (-0.1pt in 3m). Hot data = hawkish = bearish; soft data = dovish = bullish."
+    },
+    {
+     "key": "usd",
+     "name": "US dollar trend",
+     "score": -2.0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+    },
+    {
+     "key": "risk",
+     "name": "Risk appetite",
+     "score": -2.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
+    },
+    {
+     "key": "growth",
+     "name": "Global growth (stocks, China, copper)",
+     "score": -2.0,
+     "weight": 0.5,
+     "ok": true,
+     "detail": "Trend scores: US stocks -2, China stocks -2, copper -2. Positive means stronger global growth."
+    },
+    {
+     "key": "sent",
+     "name": "Crypto sentiment",
+     "score": 2.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Crypto Fear and Greed 5. Extreme fear counts as a contrarian positive, extreme greed as a negative."
+    },
+    {
+     "key": "btc",
+     "name": "Bitcoin lead",
+     "score": -2.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Bitcoin trend score -2. Altcoins usually follow Bitcoin."
+    },
+    {
+     "key": "liquidity",
+     "name": "Fed liquidity (balance sheet, Treasury cash, reverse repo)",
+     "score": 0,
+     "weight": 2.0,
+     "ok": true,
+     "detail": "Fed net liquidity about 5,875 bn, +0.3% in 13 weeks (balance sheet minus Treasury cash and reverse repo). Positive means easing."
+    },
+    {
+     "key": "credit",
+     "name": "Credit spreads (high-yield)",
+     "score": 0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+    },
+    {
+     "key": "fci",
+     "name": "Financial conditions (Chicago Fed index)",
+     "score": 0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "Chicago Fed index -0.42, +0.12 in 13 weeks. Below zero is looser than average. Positive means easier conditions."
+    },
+    {
+     "key": "trend",
+     "name": "Price trend and momentum",
+     "score": -2.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -20.6%."
+    }
+   ],
+   "expected": -15.3,
+   "expected_bias": "Bearish"
+  },
+  {
+   "symbol": "BNB-USD",
+   "name": "BNB",
+   "type": "crypto",
+   "sub": "",
+   "price": 426.79,
+   "chg1d": -1.83,
+   "chg5d": -3.05,
+   "composite": -24.2,
+   "bias": "Bearish",
+   "confidence": 42,
+   "coverage": "12/12 factors live",
+   "supports": [
+    "Crypto sentiment",
+    "Treasury and real yields"
+   ],
+   "headwinds": [
+    "Price trend and momentum",
+    "Bitcoin lead"
+   ],
+   "factors": [
+    {
+     "key": "policy",
+     "name": "Fed policy and rate expectations",
+     "score": 0.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
+    },
+    {
+     "key": "yields",
+     "name": "Treasury and real yields",
+     "score": 1.5,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
+    },
+    {
+     "key": "macro",
+     "name": "Inflation and jobs data",
+     "score": 0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "CPI 3.7% y/y (+0.02pt vs 3m ago); PCE 3.8% y/y (+0.47pt vs 3m ago); NFP 3m avg +47k; unemployment 4.0% (-0.1pt in 3m). Hot data = hawkish = bearish; soft data = dovish = bullish."
+    },
+    {
+     "key": "usd",
+     "name": "US dollar trend",
+     "score": -2.0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+    },
+    {
+     "key": "risk",
+     "name": "Risk appetite",
+     "score": -2.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on."
+    },
+    {
+     "key": "growth",
+     "name": "Global growth (stocks, China, copper)",
+     "score": -2.0,
+     "weight": 0.5,
+     "ok": true,
+     "detail": "Trend scores: US stocks -2, China stocks -2, copper -2. Positive means stronger global growth."
+    },
+    {
+     "key": "sent",
+     "name": "Crypto sentiment",
+     "score": 2.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Crypto Fear and Greed 5. Extreme fear counts as a contrarian positive, extreme greed as a negative."
+    },
+    {
+     "key": "btc",
+     "name": "Bitcoin lead",
+     "score": -2.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Bitcoin trend score -2. Altcoins usually follow Bitcoin."
+    },
+    {
+     "key": "liquidity",
+     "name": "Fed liquidity (balance sheet, Treasury cash, reverse repo)",
+     "score": 0,
+     "weight": 2.0,
+     "ok": true,
+     "detail": "Fed net liquidity about 5,875 bn, +0.3% in 13 weeks (balance sheet minus Treasury cash and reverse repo). Positive means easing."
+    },
+    {
+     "key": "credit",
+     "name": "Credit spreads (high-yield)",
+     "score": 0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+    },
+    {
+     "key": "fci",
+     "name": "Financial conditions (Chicago Fed index)",
+     "score": 0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "Chicago Fed index -0.42, +0.12 in 13 weeks. Below zero is looser than average. Positive means easier conditions."
+    },
+    {
+     "key": "trend",
+     "name": "Price trend and momentum",
+     "score": -2.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -22.9%."
+    }
+   ],
+   "expected": -12.9,
    "expected_bias": "Bearish"
   }
  ],
@@ -2811,15 +2833,15 @@
   {
    "key": "policy",
    "name": "Fed policy and rate expectations",
-   "score": -0.67,
-   "detail": "Fed funds 4.14%, 2y yield 4.78% (+64bp). Market is pricing hikes. 2y moved +5bp in 1 month.",
+   "score": 0.0,
+   "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month.",
    "ok": true
   },
   {
    "key": "yields",
    "name": "Treasury and real yields",
-   "score": 0.0,
-   "detail": "10y real yield 2.80% (+2bp in 1m), 10y nominal 4.93% (-5bp). Falling real yields support gold and BTC.",
+   "score": 1.5,
+   "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC.",
    "ok": true
   },
   {
@@ -2833,14 +2855,14 @@
    "key": "usd",
    "name": "US dollar trend",
    "score": -2.0,
-   "detail": "DXY 105.78, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar.",
+   "detail": "DXY 105.96, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar.",
    "ok": true
   },
   {
    "key": "risk",
    "name": "Risk appetite",
    "score": -2.0,
-   "detail": "VIX 23.6, S&P 500 -9.6% from its 3-month high. Positive means risk-on.",
+   "detail": "VIX 23.6, S&P 500 -10.7% from its 3-month high. Positive means risk-on.",
    "ok": true
   },
   {
@@ -2854,7 +2876,7 @@
    "key": "sent",
    "name": "Crypto sentiment",
    "score": 2.0,
-   "detail": "Crypto Fear and Greed 6. Extreme fear counts as a contrarian positive, extreme greed as a negative.",
+   "detail": "Crypto Fear and Greed 5. Extreme fear counts as a contrarian positive, extreme greed as a negative.",
    "ok": true
   },
   {
@@ -2875,7 +2897,7 @@
    "key": "credit",
    "name": "Credit spreads (high-yield)",
    "score": 0,
-   "detail": "High-yield spread 3.76 points, +0.46 in 1 month. Tight and tightening is risk-on. Positive means calm credit.",
+   "detail": "High-yield spread 3.80 points, +0.50 in 1 month. Tight and tightening is risk-on. Positive means calm credit.",
    "ok": true
   },
   {
@@ -4729,6 +4751,40 @@
    "SOL-USD": -32.3,
    "XRP-USD": -32.3,
    "BNB-USD": -32.3
+  },
+  {
+   "date": "2026-12-15",
+   "EURUSD=X": -43.9,
+   "GBPUSD=X": -26.2,
+   "USDJPY=X": 42.5,
+   "AUDUSD=X": -30.8,
+   "NZDUSD=X": -29.5,
+   "USDCAD=X": 11.2,
+   "USDCHF=X": 42.5,
+   "EURJPY=X": 0.0,
+   "GBPJPY=X": -5.0,
+   "EURGBP=X": -40.0,
+   "GC=F": 2.4,
+   "SI=F": 2.4,
+   "PL=F": -4.8,
+   "HG=F": -61.3,
+   "CL=F": -68.8,
+   "BZ=F": -68.8,
+   "NG=F": -31.2,
+   "ZW=F": -100.0,
+   "ZC=F": -78.6,
+   "ZS=F": -35.7,
+   "NQ=F": -19.0,
+   "ES=F": -30.2,
+   "YM=F": -35.2,
+   "RTY=F": -21.7,
+   "ZN=F": 40.0,
+   "ZB=F": 40.0,
+   "BTC-USD": -16.1,
+   "ETH-USD": -24.2,
+   "SOL-USD": -24.2,
+   "XRP-USD": -24.2,
+   "BNB-USD": -24.2
   }
  ]
 }
