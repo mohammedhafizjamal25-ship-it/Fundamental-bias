@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-15 10:20",
+ "generated_utc": "2026-12-16 04:49",
  "demo": false,
  "market": {
-  "gold": 3728.4,
-  "dxy": 105.96,
-  "btc": 45094.0,
-  "us10y": 4.88,
-  "real10y": 2.79
+  "gold": 3707.0,
+  "dxy": 106.01,
+  "btc": 44935.0,
+  "us10y": 4.86,
+  "real10y": 2.78
  },
  "assets": {
   "gold": {
    "composite": 2.8,
    "bias": "Neutral",
-   "expected": 27.8,
+   "expected": 34.8,
    "expected_bias": "Bullish",
    "confidence": 29,
    "factors": [
@@ -22,7 +22,7 @@
      "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.72% (+58bp). Market is pricing hikes. 2y moved -16bp in 1 month."
     },
     {
      "key": "yields",
@@ -30,7 +30,7 @@
      "score": 1.5,
      "weight": 2.0,
      "ok": true,
-     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.78% (-13bp in 1m), 10y nominal 4.86% (-29bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -46,7 +46,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 105.96, above its 50d average (103.13), +2.3% in 1m. 60d correlation with gold: -0.14."
+     "detail": "DXY 106.01, above its 50d average (103.13), +2.4% in 1m. 60d correlation with gold: -0.14."
     },
     {
      "key": "risk",
@@ -54,7 +54,7 @@
      "score": 2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -10.7% from 3m high. Fear lifts gold, hurts BTC."
+     "detail": "VIX 25.4, S&P 500 -11.8% from 3m high. Fear lifts gold, hurts BTC."
     },
     {
      "key": "demand",
@@ -70,7 +70,7 @@
      "score": -1.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 18th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 5. Crowded positioning is treated as a contrarian warning."
+     "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 18th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 6. Crowded positioning is treated as a contrarian warning."
     }
    ],
    "supports": [
@@ -86,7 +86,7 @@
   "btc": {
    "composite": -36.1,
    "bias": "Strong bearish",
-   "expected": -25.0,
+   "expected": -20.8,
    "expected_bias": "Bearish",
    "confidence": 43,
    "factors": [
@@ -96,7 +96,7 @@
      "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.74% (+60bp). Market is pricing hikes. 2y moved -12bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.72% (+58bp). Market is pricing hikes. 2y moved -16bp in 1 month."
     },
     {
      "key": "yields",
@@ -104,7 +104,7 @@
      "score": 1.5,
      "weight": 1.0,
      "ok": true,
-     "detail": "10y real yield 2.79% (-7bp in 1m), 10y nominal 4.88% (-22bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.78% (-13bp in 1m), 10y nominal 4.86% (-29bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -120,7 +120,7 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 105.96, above its 50d average (103.13), +2.3% in 1m. 60d correlation with gold: -0.14."
+     "detail": "DXY 106.01, above its 50d average (103.13), +2.4% in 1m. 60d correlation with gold: -0.14."
     },
     {
      "key": "risk",
@@ -128,7 +128,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 23.6, S&P 500 -10.7% from 3m high. Fear lifts gold, hurts BTC."
+     "detail": "VIX 25.4, S&P 500 -11.8% from 3m high. Fear lifts gold, hurts BTC."
     },
     {
      "key": "demand",
@@ -144,7 +144,7 @@
      "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 18th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 5. Crowded positioning is treated as a contrarian warning."
+     "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 18th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 6. Crowded positioning is treated as a contrarian warning."
     }
    ],
    "supports": [
@@ -377,6 +377,11 @@
   },
   {
    "date": "2026-12-15",
+   "gold": 2.8,
+   "btc": -36.1
+  },
+  {
+   "date": "2026-12-16",
    "gold": 2.8,
    "btc": -36.1
   }
