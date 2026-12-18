@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18 10:33",
+ "generated_utc": "2026-12-18 16:29",
  "demo": false,
  "instruments": [
   {
@@ -7,12 +7,12 @@
    "name": "EUR/USD",
    "type": "forex",
    "sub": "",
-   "price": 1.07239,
-   "chg1d": 0.49,
-   "chg5d": -0.35,
-   "composite": -59.4,
+   "price": 1.06895,
+   "chg1d": 0.17,
+   "chg5d": -0.67,
+   "composite": -49.6,
    "bias": "Strong bearish",
-   "confidence": 67,
+   "confidence": 44,
    "coverage": "9/9 factors live",
    "supports": [
     "Treasury and real yields"
@@ -52,15 +52,15 @@
      "score": -2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 0.75,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -73,10 +73,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "rates",
@@ -92,10 +92,10 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.2%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.6%."
     }
    ],
-   "expected": -61.8,
+   "expected": -47.2,
    "expected_bias": "Strong bearish"
   },
   {
@@ -103,12 +103,12 @@
    "name": "GBP/USD",
    "type": "forex",
    "sub": "",
-   "price": 1.27846,
-   "chg1d": 0.19,
-   "chg5d": -0.95,
-   "composite": -31.8,
+   "price": 1.2784,
+   "chg1d": 0.18,
+   "chg5d": -0.96,
+   "composite": -19.9,
    "bias": "Bearish",
-   "confidence": 56,
+   "confidence": 33,
    "coverage": "9/9 factors live",
    "supports": [
     "Interest-rate differential",
@@ -149,15 +149,15 @@
      "score": -2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -170,10 +170,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "rates",
@@ -192,28 +192,27 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.3%."
     }
    ],
-   "expected": -29.5,
-   "expected_bias": "Bearish"
+   "expected": -11.6,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "USDJPY=X",
    "name": "USD/JPY",
    "type": "forex",
    "sub": "",
-   "price": 161.5,
-   "chg1d": -0.4,
-   "chg5d": -0.04,
-   "composite": 48.4,
+   "price": 161.63,
+   "chg1d": -0.32,
+   "chg5d": 0.04,
+   "composite": 50.8,
    "bias": "Strong bullish",
-   "confidence": 56,
+   "confidence": 44,
    "coverage": "9/9 factors live",
    "supports": [
     "US dollar trend",
     "Interest-rate differential"
    ],
    "headwinds": [
-    "Treasury and real yields",
-    "Risk appetite"
+    "Treasury and real yields"
    ],
    "factors": [
     {
@@ -246,15 +245,15 @@
      "score": 2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "Inverse effect on this instrument. DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -267,10 +266,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": 1,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "Inverse effect on this instrument. High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "Inverse effect on this instrument. High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "rates",
@@ -286,10 +285,10 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +1.1%."
+     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +1.2%."
     }
    ],
-   "expected": 46.0,
+   "expected": 49.5,
    "expected_bias": "Strong bullish"
   },
   {
@@ -297,12 +296,12 @@
    "name": "AUD/USD",
    "type": "forex",
    "sub": "",
-   "price": 0.64679,
-   "chg1d": 1.19,
-   "chg5d": -0.38,
-   "composite": -36.0,
-   "bias": "Strong bearish",
-   "confidence": 56,
+   "price": 0.64758,
+   "chg1d": 1.31,
+   "chg5d": -0.26,
+   "composite": -18.6,
+   "bias": "Bearish",
+   "confidence": 33,
    "coverage": "9/9 factors live",
    "supports": [
     "Interest-rate differential",
@@ -310,7 +309,7 @@
    ],
    "headwinds": [
     "US dollar trend",
-    "Risk appetite"
+    "Price trend and momentum"
    ],
    "factors": [
     {
@@ -343,15 +342,15 @@
      "score": -2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.7,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -364,10 +363,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "rates",
@@ -383,23 +382,23 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.8%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.7%."
     }
    ],
-   "expected": -33.8,
-   "expected_bias": "Bearish"
+   "expected": -7.7,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "NZDUSD=X",
    "name": "NZD/USD",
    "type": "forex",
    "sub": "",
-   "price": 0.53568,
-   "chg1d": 0.77,
-   "chg5d": 0.14,
-   "composite": -44.0,
-   "bias": "Strong bearish",
-   "confidence": 56,
+   "price": 0.53619,
+   "chg1d": 0.87,
+   "chg5d": 0.24,
+   "composite": -28.0,
+   "bias": "Bearish",
+   "confidence": 33,
    "coverage": "9/9 factors live",
    "supports": [
     "Treasury and real yields"
@@ -439,15 +438,15 @@
      "score": -2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -460,10 +459,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "rates",
@@ -479,27 +478,27 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.3%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.2%."
     }
    ],
-   "expected": -46.3,
-   "expected_bias": "Strong bearish"
+   "expected": -22.3,
+   "expected_bias": "Bearish"
   },
   {
    "symbol": "USDCAD=X",
    "name": "USD/CAD",
    "type": "forex",
    "sub": "",
-   "price": 1.44404,
-   "chg1d": -0.28,
-   "chg5d": 0.23,
-   "composite": 26.0,
+   "price": 1.44229,
+   "chg1d": -0.4,
+   "chg5d": 0.11,
+   "composite": 12.5,
    "bias": "Bullish",
-   "confidence": 56,
+   "confidence": 33,
    "coverage": "9/9 factors live",
    "supports": [
     "US dollar trend",
-    "Risk appetite"
+    "Price trend and momentum"
    ],
    "headwinds": [
     "Interest-rate differential",
@@ -536,15 +535,15 @@
      "score": 2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "Inverse effect on this instrument. DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": 2.0,
+     "score": 0,
      "weight": 1.2,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -557,10 +556,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": 1,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "Inverse effect on this instrument. High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "Inverse effect on this instrument. High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "rates",
@@ -576,31 +575,30 @@
      "score": 1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +0.7%."
+     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +0.6%."
     }
    ],
-   "expected": 28.3,
-   "expected_bias": "Bullish"
+   "expected": 8.1,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "USDCHF=X",
    "name": "USD/CHF",
    "type": "forex",
    "sub": "",
-   "price": 0.86767,
-   "chg1d": -0.57,
-   "chg5d": 0.3,
-   "composite": 38.4,
+   "price": 0.86868,
+   "chg1d": -0.45,
+   "chg5d": 0.42,
+   "composite": 40.8,
    "bias": "Strong bullish",
-   "confidence": 56,
+   "confidence": 44,
    "coverage": "9/9 factors live",
    "supports": [
     "US dollar trend",
     "Price trend and momentum"
    ],
    "headwinds": [
-    "Treasury and real yields",
-    "Risk appetite"
+    "Treasury and real yields"
    ],
    "factors": [
     {
@@ -633,15 +631,15 @@
      "score": 2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "Inverse effect on this instrument. DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -654,10 +652,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": 1,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "Inverse effect on this instrument. High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "Inverse effect on this instrument. High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "rates",
@@ -673,10 +671,10 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +2.8%."
+     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +2.9%."
     }
    ],
-   "expected": 30.9,
+   "expected": 34.5,
    "expected_bias": "Bullish"
   },
   {
@@ -684,28 +682,27 @@
    "name": "EUR/JPY",
    "type": "forex",
    "sub": "",
-   "price": 173.12,
-   "chg1d": 0.05,
-   "chg5d": -0.43,
-   "composite": 0.0,
+   "price": 172.71,
+   "chg1d": -0.19,
+   "chg5d": -0.67,
+   "composite": 10.5,
    "bias": "Neutral",
-   "confidence": 0,
+   "confidence": 33,
    "coverage": "3/3 factors live",
    "supports": [
     "Interest-rate differential"
    ],
    "headwinds": [
-    "Risk appetite",
     "Price trend and momentum"
    ],
    "factors": [
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.25,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "rates",
@@ -718,42 +715,41 @@
     {
      "key": "trend",
      "name": "Price trend and momentum",
-     "score": -1.0,
+     "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.2%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.4%."
     }
    ],
-   "expected": 7.9,
-   "expected_bias": "Neutral"
+   "expected": 23.6,
+   "expected_bias": "Bullish"
   },
   {
    "symbol": "GBPJPY=X",
    "name": "GBP/JPY",
    "type": "forex",
    "sub": "",
-   "price": 206.43,
-   "chg1d": -0.22,
-   "chg5d": -1.01,
-   "composite": -20.0,
-   "bias": "Bearish",
-   "confidence": 67,
+   "price": 206.6,
+   "chg1d": -0.14,
+   "chg5d": -0.93,
+   "composite": 25.0,
+   "bias": "Bullish",
+   "confidence": 33,
    "coverage": "3/3 factors live",
    "supports": [
     "Interest-rate differential"
    ],
    "headwinds": [
-    "Price trend and momentum",
-    "Risk appetite"
+    "Price trend and momentum"
    ],
    "factors": [
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "rates",
@@ -766,41 +762,40 @@
     {
      "key": "trend",
      "name": "Price trend and momentum",
-     "score": -2.0,
+     "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.2%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.1%."
     }
    ],
-   "expected": -20.0,
-   "expected_bias": "Bearish"
+   "expected": 47.5,
+   "expected_bias": "Strong bullish"
   },
   {
    "symbol": "EURGBP=X",
    "name": "EUR/GBP",
    "type": "forex",
    "sub": "",
-   "price": 0.83858,
-   "chg1d": 0.28,
-   "chg5d": 0.58,
-   "composite": -20.0,
-   "bias": "Bearish",
-   "confidence": 33,
+   "price": 0.8359,
+   "chg1d": -0.05,
+   "chg5d": 0.26,
+   "composite": -46.7,
+   "bias": "Strong bearish",
+   "confidence": 67,
    "coverage": "3/3 factors live",
-   "supports": [
-    "Risk appetite"
-   ],
+   "supports": [],
    "headwinds": [
-    "Interest-rate differential"
+    "Interest-rate differential",
+    "Price trend and momentum"
    ],
    "factors": [
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": 2.0,
+     "score": 0,
      "weight": 0.25,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "rates",
@@ -813,30 +808,29 @@
     {
      "key": "trend",
      "name": "Price trend and momentum",
-     "score": 0.0,
+     "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and below its 200-day average; 20-day move +0.1%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -0.2%."
     }
    ],
-   "expected": -10.0,
-   "expected_bias": "Neutral"
+   "expected": -50.1,
+   "expected_bias": "Strong bearish"
   },
   {
    "symbol": "GC=F",
    "name": "Gold",
    "type": "commodity",
    "sub": "precious",
-   "price": 3663.8,
-   "chg1d": -1.9,
-   "chg5d": -2.13,
-   "composite": -0.0,
+   "price": 3662.3,
+   "chg1d": -1.94,
+   "chg5d": -2.17,
+   "composite": -11.9,
    "bias": "Neutral",
-   "confidence": 0,
+   "confidence": 33,
    "coverage": "9/9 factors live",
    "supports": [
-    "Treasury and real yields",
-    "Risk appetite"
+    "Treasury and real yields"
    ],
    "headwinds": [
     "US dollar trend",
@@ -873,15 +867,15 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": 2.0,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -894,10 +888,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": 1,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "Inverse effect on this instrument. High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "Inverse effect on this instrument. High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -916,7 +910,7 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move -0.6%."
     }
    ],
-   "expected": 8.3,
+   "expected": -9.5,
    "expected_bias": "Neutral"
   },
   {
@@ -924,16 +918,15 @@
    "name": "Silver",
    "type": "commodity",
    "sub": "precious",
-   "price": 42.67,
-   "chg1d": -1.51,
-   "chg5d": -1.44,
-   "composite": -0.0,
+   "price": 42.7,
+   "chg1d": -1.44,
+   "chg5d": -1.37,
+   "composite": -11.9,
    "bias": "Neutral",
-   "confidence": 0,
+   "confidence": 33,
    "coverage": "9/9 factors live",
    "supports": [
-    "Treasury and real yields",
-    "Risk appetite"
+    "Treasury and real yields"
    ],
    "headwinds": [
     "US dollar trend",
@@ -970,15 +963,15 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": 2.0,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -991,10 +984,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": 1,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "Inverse effect on this instrument. High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "Inverse effect on this instrument. High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1013,7 +1006,7 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move -3.7%."
     }
    ],
-   "expected": 11.9,
+   "expected": -6.0,
    "expected_bias": "Neutral"
   },
   {
@@ -1021,16 +1014,15 @@
    "name": "Platinum",
    "type": "commodity",
    "sub": "precious",
-   "price": 1293.8,
-   "chg1d": -1.97,
-   "chg5d": 0.43,
-   "composite": -0.0,
+   "price": 1312.4,
+   "chg1d": -0.56,
+   "chg5d": 1.88,
+   "composite": -11.9,
    "bias": "Neutral",
-   "confidence": 0,
+   "confidence": 33,
    "coverage": "9/9 factors live",
    "supports": [
-    "Treasury and real yields",
-    "Risk appetite"
+    "Treasury and real yields"
    ],
    "headwinds": [
     "US dollar trend",
@@ -1067,15 +1059,15 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": 2.0,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "liquidity",
@@ -1088,10 +1080,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": 1,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "Inverse effect on this instrument. High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "Inverse effect on this instrument. High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1107,10 +1099,10 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -4.0%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.6%."
     }
    ],
-   "expected": 11.9,
+   "expected": -6.0,
    "expected_bias": "Neutral"
   },
   {
@@ -1118,19 +1110,19 @@
    "name": "Copper",
    "type": "commodity",
    "sub": "industrial",
-   "price": 5.441,
-   "chg1d": 0.55,
-   "chg5d": 0.96,
-   "composite": -57.1,
+   "price": 5.451,
+   "chg1d": 0.73,
+   "chg5d": 1.15,
+   "composite": -37.1,
    "bias": "Strong bearish",
-   "confidence": 60,
+   "confidence": 40,
    "coverage": "10/10 factors live",
    "supports": [
     "Treasury and real yields"
    ],
    "headwinds": [
     "Global growth (stocks, China, copper)",
-    "Risk appetite"
+    "US dollar trend"
    ],
    "factors": [
     {
@@ -1163,15 +1155,15 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1192,10 +1184,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1211,28 +1203,28 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -3.3%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -3.1%."
     }
    ],
-   "expected": -52.3,
-   "expected_bias": "Strong bearish"
+   "expected": -22.3,
+   "expected_bias": "Bearish"
   },
   {
    "symbol": "CL=F",
    "name": "WTI crude oil",
    "type": "commodity",
    "sub": "energy",
-   "price": 80.31,
-   "chg1d": -1.47,
-   "chg5d": 4.03,
-   "composite": -63.6,
+   "price": 81.12,
+   "chg1d": -0.48,
+   "chg5d": 5.08,
+   "composite": -44.8,
    "bias": "Strong bearish",
-   "confidence": 75,
+   "confidence": 50,
    "coverage": "8/8 factors live",
    "supports": [],
    "headwinds": [
     "Global growth (stocks, China, copper)",
-    "Risk appetite"
+    "US dollar trend"
    ],
    "factors": [
     {
@@ -1249,15 +1241,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1278,10 +1270,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1297,28 +1289,28 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -3.5%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.5%."
     }
    ],
-   "expected": -60.0,
-   "expected_bias": "Strong bearish"
+   "expected": -31.8,
+   "expected_bias": "Bearish"
   },
   {
    "symbol": "BZ=F",
    "name": "Brent crude oil",
    "type": "commodity",
    "sub": "energy",
-   "price": 87.2,
-   "chg1d": -2.74,
-   "chg5d": 2.87,
-   "composite": -63.6,
+   "price": 88.03,
+   "chg1d": -1.82,
+   "chg5d": 3.85,
+   "composite": -44.8,
    "bias": "Strong bearish",
-   "confidence": 75,
+   "confidence": 50,
    "coverage": "8/8 factors live",
    "supports": [],
    "headwinds": [
     "Global growth (stocks, China, copper)",
-    "Risk appetite"
+    "US dollar trend"
    ],
    "factors": [
     {
@@ -1335,15 +1327,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1364,10 +1356,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1383,30 +1375,30 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -5.2%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -4.3%."
     }
    ],
-   "expected": -60.0,
-   "expected_bias": "Strong bearish"
+   "expected": -31.8,
+   "expected_bias": "Bearish"
   },
   {
    "symbol": "NG=F",
    "name": "Natural gas",
    "type": "commodity",
    "sub": "energy",
-   "price": 3.578,
-   "chg1d": -0.8,
-   "chg5d": -9.9,
-   "composite": -44.8,
-   "bias": "Strong bearish",
-   "confidence": 62,
+   "price": 3.59,
+   "chg1d": -0.47,
+   "chg5d": -9.59,
+   "composite": -26.1,
+   "bias": "Bearish",
+   "confidence": 38,
    "coverage": "8/8 factors live",
    "supports": [
     "Price trend and momentum"
    ],
    "headwinds": [
     "Global growth (stocks, China, copper)",
-    "Risk appetite"
+    "US dollar trend"
    ],
    "factors": [
     {
@@ -1423,15 +1415,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1452,10 +1444,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1471,77 +1463,23 @@
      "score": 1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +9.5%."
+     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +9.9%."
     }
    ],
-   "expected": -50.5,
-   "expected_bias": "Strong bearish"
+   "expected": -22.5,
+   "expected_bias": "Bearish"
   },
   {
    "symbol": "ZW=F",
    "name": "Wheat",
    "type": "commodity",
    "sub": "agri",
-   "price": 548.25,
-   "chg1d": -0.77,
-   "chg5d": 2.52,
-   "composite": -97.6,
+   "price": 550.25,
+   "chg1d": -0.41,
+   "chg5d": 2.9,
+   "composite": -61.9,
    "bias": "Strong bearish",
-   "confidence": 100,
-   "coverage": "4/4 factors live",
-   "supports": [],
-   "headwinds": [
-    "Price trend and momentum",
-    "US dollar trend"
-   ],
-   "factors": [
-    {
-     "key": "usd",
-     "name": "US dollar trend",
-     "score": -2.0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
-    },
-    {
-     "key": "risk",
-     "name": "Risk appetite",
-     "score": -2.0,
-     "weight": 0.5,
-     "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
-    },
-    {
-     "key": "growth",
-     "name": "Global growth (stocks, China, copper)",
-     "score": -1.67,
-     "weight": 0.5,
-     "ok": true,
-     "detail": "Trend scores: US stocks -1, China stocks -2, copper -2. Positive means stronger global growth."
-    },
-    {
-     "key": "trend",
-     "name": "Price trend and momentum",
-     "score": -2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -5.2%."
-    }
-   ],
-   "expected": -100,
-   "expected_bias": "Strong bearish"
-  },
-  {
-   "symbol": "ZC=F",
-   "name": "Corn",
-   "type": "commodity",
-   "sub": "agri",
-   "price": 441.25,
-   "chg1d": -0.06,
-   "chg5d": 3.28,
-   "composite": -76.2,
-   "bias": "Strong bearish",
-   "confidence": 100,
+   "confidence": 75,
    "coverage": "4/4 factors live",
    "supports": [],
    "headwinds": [
@@ -1555,15 +1493,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1579,30 +1517,28 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +0.5%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -4.8%."
     }
    ],
-   "expected": -75.0,
+   "expected": -53.5,
    "expected_bias": "Strong bearish"
   },
   {
-   "symbol": "ZS=F",
-   "name": "Soybeans",
+   "symbol": "ZC=F",
+   "name": "Corn",
    "type": "commodity",
    "sub": "agri",
-   "price": 1266.0,
-   "chg1d": 0.52,
-   "chg5d": 0.14,
-   "composite": -11.9,
-   "bias": "Neutral",
+   "price": 439.0,
+   "chg1d": -0.57,
+   "chg5d": 2.75,
+   "composite": -61.9,
+   "bias": "Strong bearish",
    "confidence": 75,
    "coverage": "4/4 factors live",
-   "supports": [
-    "Price trend and momentum"
-   ],
+   "supports": [],
    "headwinds": [
     "US dollar trend",
-    "Risk appetite"
+    "Price trend and momentum"
    ],
    "factors": [
     {
@@ -1611,15 +1547,71 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
+    },
+    {
+     "key": "growth",
+     "name": "Global growth (stocks, China, copper)",
+     "score": -1.67,
+     "weight": 0.5,
+     "ok": true,
+     "detail": "Trend scores: US stocks -1, China stocks -2, copper -2. Positive means stronger global growth."
+    },
+    {
+     "key": "trend",
+     "name": "Price trend and momentum",
+     "score": -1.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +0.0%."
+    }
+   ],
+   "expected": -53.5,
+   "expected_bias": "Strong bearish"
+  },
+  {
+   "symbol": "ZS=F",
+   "name": "Soybeans",
+   "type": "commodity",
+   "sub": "agri",
+   "price": 1262.0,
+   "chg1d": 0.2,
+   "chg5d": -0.18,
+   "composite": 2.4,
+   "bias": "Neutral",
+   "confidence": 25,
+   "coverage": "4/4 factors live",
+   "supports": [
+    "Price trend and momentum"
+   ],
+   "headwinds": [
+    "US dollar trend",
+    "Global growth (stocks, China, copper)"
+   ],
+   "factors": [
+    {
+     "key": "usd",
+     "name": "US dollar trend",
+     "score": -2.0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
+    },
+    {
+     "key": "risk",
+     "name": "Risk appetite",
+     "score": 0,
+     "weight": 0.5,
+     "ok": true,
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1635,30 +1627,30 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +4.8%."
+     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +4.5%."
     }
    ],
-   "expected": 0.0,
-   "expected_bias": "Neutral"
+   "expected": 21.4,
+   "expected_bias": "Bullish"
   },
   {
    "symbol": "NQ=F",
    "name": "Nasdaq 100 futures",
    "type": "index",
    "sub": "growth",
-   "price": 27538.0,
-   "chg1d": 0.56,
-   "chg5d": 4.62,
-   "composite": -28.2,
-   "bias": "Bearish",
-   "confidence": 60,
+   "price": 27920.0,
+   "chg1d": 1.95,
+   "chg5d": 6.07,
+   "composite": -7.5,
+   "bias": "Neutral",
+   "confidence": 40,
    "coverage": "10/10 factors live",
    "supports": [
     "Treasury and real yields"
    ],
    "headwinds": [
-    "Risk appetite",
-    "Credit spreads (high-yield)"
+    "Global growth (stocks, China, copper)",
+    "Price trend and momentum"
    ],
    "factors": [
     {
@@ -1691,15 +1683,15 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 2.0,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1720,10 +1712,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 2.0,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1739,30 +1731,30 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +3.5%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +5.0%."
     }
    ],
-   "expected": -23.4,
-   "expected_bias": "Bearish"
+   "expected": 7.7,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "ES=F",
    "name": "S&P 500 futures",
    "type": "index",
    "sub": "broad",
-   "price": 7244.0,
-   "chg1d": 0.66,
-   "chg5d": 2.48,
-   "composite": -33.7,
+   "price": 7349.0,
+   "chg1d": 2.12,
+   "chg5d": 3.96,
+   "composite": -13.0,
    "bias": "Bearish",
-   "confidence": 60,
+   "confidence": 40,
    "coverage": "10/10 factors live",
    "supports": [
     "Treasury and real yields"
    ],
    "headwinds": [
-    "Risk appetite",
-    "Global growth (stocks, China, copper)"
+    "Global growth (stocks, China, copper)",
+    "Price trend and momentum"
    ],
    "factors": [
     {
@@ -1795,15 +1787,15 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 2.0,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1824,10 +1816,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 2.0,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1843,30 +1835,30 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +0.6%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +2.1%."
     }
    ],
-   "expected": -29.9,
-   "expected_bias": "Bearish"
+   "expected": 1.2,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "YM=F",
    "name": "Dow Jones futures",
    "type": "index",
    "sub": "value",
-   "price": 49358.0,
-   "chg1d": 0.79,
-   "chg5d": 0.66,
-   "composite": -37.1,
-   "bias": "Strong bearish",
-   "confidence": 60,
+   "price": 50061.0,
+   "chg1d": 2.23,
+   "chg5d": 2.1,
+   "composite": -18.6,
+   "bias": "Bearish",
+   "confidence": 40,
    "coverage": "10/10 factors live",
    "supports": [
     "Treasury and real yields"
    ],
    "headwinds": [
     "Global growth (stocks, China, copper)",
-    "Risk appetite"
+    "Price trend and momentum"
    ],
    "factors": [
     {
@@ -1899,15 +1891,15 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1928,10 +1920,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 2.0,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -1947,30 +1939,30 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +0.4%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +1.8%."
     }
    ],
-   "expected": -34.0,
-   "expected_bias": "Bearish"
+   "expected": -6.3,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "RTY=F",
    "name": "Russell 2000 futures",
    "type": "index",
    "sub": "small",
-   "price": 2686.4,
-   "chg1d": 0.59,
-   "chg5d": 1.51,
-   "composite": -29.5,
+   "price": 2709.0,
+   "chg1d": 1.44,
+   "chg5d": 2.37,
+   "composite": -12.8,
    "bias": "Bearish",
-   "confidence": 60,
+   "confidence": 40,
    "coverage": "10/10 factors live",
    "supports": [
     "Treasury and real yields"
    ],
    "headwinds": [
     "Global growth (stocks, China, copper)",
-    "Risk appetite"
+    "Price trend and momentum"
    ],
    "factors": [
     {
@@ -2003,15 +1995,15 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2032,10 +2024,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 2.0,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -2051,27 +2043,27 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +0.9%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +1.7%."
     }
    ],
-   "expected": -24.2,
-   "expected_bias": "Bearish"
+   "expected": 0.8,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "ZN=F",
    "name": "10-year T-note futures",
    "type": "bond",
    "sub": "",
-   "price": 106.23,
-   "chg1d": -0.13,
-   "chg5d": -0.57,
-   "composite": 30.5,
+   "price": 106.22,
+   "chg1d": -0.15,
+   "chg5d": -0.58,
+   "composite": 16.2,
    "bias": "Bullish",
-   "confidence": 50,
+   "confidence": 25,
    "coverage": "8/8 factors live",
    "supports": [
     "Treasury and real yields",
-    "Risk appetite"
+    "Global growth (stocks, China, copper)"
    ],
    "headwinds": [
     "Fed policy and rate expectations"
@@ -2104,10 +2096,10 @@
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": 2.0,
+     "score": 0,
      "weight": 0.75,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2128,10 +2120,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": 1,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "Inverse effect on this instrument. High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "trend",
@@ -2142,24 +2134,24 @@
      "detail": "Price is above its 50-day and below its 200-day average; 20-day move +0.3%."
     }
    ],
-   "expected": 37.2,
-   "expected_bias": "Strong bullish"
+   "expected": 15.7,
+   "expected_bias": "Bullish"
   },
   {
    "symbol": "ZB=F",
    "name": "30-year T-bond futures",
    "type": "bond",
    "sub": "",
-   "price": 106.47,
-   "chg1d": -0.58,
-   "chg5d": -1.79,
-   "composite": 21.9,
-   "bias": "Bullish",
-   "confidence": 50,
+   "price": 106.5,
+   "chg1d": -0.55,
+   "chg5d": -1.76,
+   "composite": 7.6,
+   "bias": "Neutral",
+   "confidence": 25,
    "coverage": "8/8 factors live",
    "supports": [
     "Treasury and real yields",
-    "Risk appetite"
+    "Global growth (stocks, China, copper)"
    ],
    "headwinds": [
     "Price trend and momentum",
@@ -2193,10 +2185,10 @@
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": 2.0,
+     "score": 0,
      "weight": 0.75,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2217,10 +2209,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": 1,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "Inverse effect on this instrument. High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "trend",
@@ -2231,20 +2223,20 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move +0.2%."
     }
    ],
-   "expected": 28.6,
-   "expected_bias": "Bullish"
+   "expected": 7.1,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "type": "crypto",
    "sub": "",
-   "price": 44226.46,
-   "chg1d": -1.22,
-   "chg5d": -7.06,
-   "composite": -24.4,
-   "bias": "Bearish",
-   "confidence": 55,
+   "price": 45618.73,
+   "chg1d": 1.89,
+   "chg5d": -4.13,
+   "composite": -8.4,
+   "bias": "Neutral",
+   "confidence": 36,
    "coverage": "11/11 factors live",
    "supports": [
     "Crypto sentiment",
@@ -2252,7 +2244,7 @@
    ],
    "headwinds": [
     "Price trend and momentum",
-    "Risk appetite"
+    "US dollar trend"
    ],
    "factors": [
     {
@@ -2285,15 +2277,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2322,10 +2314,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -2341,31 +2333,31 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -25.4%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -23.1%."
     }
    ],
-   "expected": -24.1,
-   "expected_bias": "Bearish"
+   "expected": -0.1,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "ETH-USD",
    "name": "Ethereum",
    "type": "crypto",
    "sub": "",
-   "price": 1422.93,
-   "chg1d": -0.86,
-   "chg5d": -3.17,
-   "composite": -31.7,
+   "price": 1497.95,
+   "chg1d": 4.37,
+   "chg5d": 1.93,
+   "composite": -12.4,
    "bias": "Bearish",
-   "confidence": 58,
+   "confidence": 42,
    "coverage": "12/12 factors live",
    "supports": [
     "Crypto sentiment",
     "Treasury and real yields"
    ],
    "headwinds": [
-    "Price trend and momentum",
-    "Bitcoin lead"
+    "Bitcoin lead",
+    "US dollar trend"
    ],
    "factors": [
     {
@@ -2398,15 +2390,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2443,10 +2435,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -2459,26 +2451,26 @@
     {
      "key": "trend",
      "name": "Price trend and momentum",
-     "score": -2.0,
+     "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -13.6%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -9.0%."
     }
    ],
-   "expected": -31.4,
-   "expected_bias": "Bearish"
+   "expected": -2.5,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "SOL-USD",
    "name": "Solana",
    "type": "crypto",
    "sub": "",
-   "price": 54.93,
-   "chg1d": -1.89,
-   "chg5d": -4.43,
-   "composite": -31.7,
+   "price": 56.87,
+   "chg1d": 1.58,
+   "chg5d": -1.05,
+   "composite": -17.2,
    "bias": "Bearish",
-   "confidence": 58,
+   "confidence": 42,
    "coverage": "12/12 factors live",
    "supports": [
     "Crypto sentiment",
@@ -2519,15 +2511,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2564,10 +2556,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -2583,23 +2575,23 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -22.0%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -19.3%."
     }
    ],
-   "expected": -31.4,
-   "expected_bias": "Bearish"
+   "expected": -9.7,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "XRP-USD",
    "name": "XRP",
    "type": "crypto",
    "sub": "",
-   "price": 0.7561,
-   "chg1d": -0.65,
-   "chg5d": -3.8,
-   "composite": -31.7,
+   "price": 0.7704,
+   "chg1d": 1.23,
+   "chg5d": -1.98,
+   "composite": -17.2,
    "bias": "Bearish",
-   "confidence": 58,
+   "confidence": 42,
    "coverage": "12/12 factors live",
    "supports": [
     "Crypto sentiment",
@@ -2640,15 +2632,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2685,10 +2677,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -2704,23 +2696,23 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -19.5%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -18.0%."
     }
    ],
-   "expected": -31.4,
-   "expected_bias": "Bearish"
+   "expected": -9.7,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "BNB-USD",
    "name": "BNB",
    "type": "crypto",
    "sub": "",
-   "price": 429.8,
-   "chg1d": -1.15,
-   "chg5d": -4.38,
-   "composite": -31.7,
+   "price": 442.6,
+   "chg1d": 1.79,
+   "chg5d": -1.54,
+   "composite": -17.2,
    "bias": "Bearish",
-   "confidence": 58,
+   "confidence": 42,
    "coverage": "12/12 factors live",
    "supports": [
     "Crypto sentiment",
@@ -2761,15 +2753,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2806,10 +2798,10 @@
     {
      "key": "credit",
      "name": "Credit spreads (high-yield)",
-     "score": -1,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+     "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
     },
     {
      "key": "fci",
@@ -2825,11 +2817,11 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -22.1%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -19.8%."
     }
    ],
-   "expected": -31.4,
-   "expected_bias": "Bearish"
+   "expected": -9.7,
+   "expected_bias": "Neutral"
   }
  ],
  "drivers": [
@@ -2858,14 +2850,14 @@
    "key": "usd",
    "name": "US dollar trend",
    "score": -2.0,
-   "detail": "DXY 106.11, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar.",
+   "detail": "DXY 106.35, above its 50-day average, +2.4% in 1 month. Positive means a weaker dollar.",
    "ok": true
   },
   {
    "key": "risk",
    "name": "Risk appetite",
-   "score": -2.0,
-   "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on.",
+   "score": 0,
+   "detail": "VIX 18.3, S&P 500 -6.7% from its 3-month high. Positive means risk-on.",
    "ok": true
   },
   {
@@ -2899,8 +2891,8 @@
   {
    "key": "credit",
    "name": "Credit spreads (high-yield)",
-   "score": -1,
-   "detail": "High-yield spread 3.89 points, +0.55 in 1 month. Tight and tightening is risk-on. Positive means calm credit.",
+   "score": 0,
+   "detail": "High-yield spread 3.71 points, +0.28 in 1 month. Tight and tightening is risk-on. Positive means calm credit.",
    "ok": true
   },
   {
@@ -4859,37 +4851,37 @@
   },
   {
    "date": "2026-12-18",
-   "EURUSD=X": -59.4,
-   "GBPUSD=X": -31.8,
-   "USDJPY=X": 48.4,
-   "AUDUSD=X": -36.0,
-   "NZDUSD=X": -44.0,
-   "USDCAD=X": 26.0,
-   "USDCHF=X": 38.4,
-   "EURJPY=X": 0.0,
-   "GBPJPY=X": -20.0,
-   "EURGBP=X": -20.0,
-   "GC=F": -0.0,
-   "SI=F": -0.0,
-   "PL=F": -0.0,
-   "HG=F": -57.1,
-   "CL=F": -63.6,
-   "BZ=F": -63.6,
-   "NG=F": -44.8,
-   "ZW=F": -97.6,
-   "ZC=F": -76.2,
-   "ZS=F": -11.9,
-   "NQ=F": -28.2,
-   "ES=F": -33.7,
-   "YM=F": -37.1,
-   "RTY=F": -29.5,
-   "ZN=F": 30.5,
-   "ZB=F": 21.9,
-   "BTC-USD": -24.4,
-   "ETH-USD": -31.7,
-   "SOL-USD": -31.7,
-   "XRP-USD": -31.7,
-   "BNB-USD": -31.7
+   "EURUSD=X": -49.6,
+   "GBPUSD=X": -19.9,
+   "USDJPY=X": 50.8,
+   "AUDUSD=X": -18.6,
+   "NZDUSD=X": -28.0,
+   "USDCAD=X": 12.5,
+   "USDCHF=X": 40.8,
+   "EURJPY=X": 10.5,
+   "GBPJPY=X": 25.0,
+   "EURGBP=X": -46.7,
+   "GC=F": -11.9,
+   "SI=F": -11.9,
+   "PL=F": -11.9,
+   "HG=F": -37.1,
+   "CL=F": -44.8,
+   "BZ=F": -44.8,
+   "NG=F": -26.1,
+   "ZW=F": -61.9,
+   "ZC=F": -61.9,
+   "ZS=F": 2.4,
+   "NQ=F": -7.5,
+   "ES=F": -13.0,
+   "YM=F": -18.6,
+   "RTY=F": -12.8,
+   "ZN=F": 16.2,
+   "ZB=F": 7.6,
+   "BTC-USD": -8.4,
+   "ETH-USD": -12.4,
+   "SOL-USD": -17.2,
+   "XRP-USD": -17.2,
+   "BNB-USD": -17.2
   }
  ]
 }
