@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18 10:34",
+ "generated_utc": "2026-12-18 20:45",
  "demo": false,
  "instruments": [
   {
@@ -7,12 +7,12 @@
    "name": "EUR/USD",
    "type": "forex",
    "sub": "",
-   "price": 1.07227,
-   "chg1d": 0.48,
-   "chg5d": -0.36,
-   "composite": -66.7,
+   "price": 1.06803,
+   "chg1d": 0.08,
+   "chg5d": -0.76,
+   "composite": -58.1,
    "bias": "Strong bearish",
-   "confidence": 71,
+   "confidence": 57,
    "coverage": "7/7 factors live",
    "supports": [
     "Treasury and real yields"
@@ -52,15 +52,15 @@
      "score": -2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 0.75,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "rates",
@@ -76,10 +76,10 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.3%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.6%."
     }
    ],
-   "expected": -57.9,
+   "expected": -45.0,
    "expected_bias": "Strong bearish"
   },
   {
@@ -87,12 +87,12 @@
    "name": "GBP/USD",
    "type": "forex",
    "sub": "",
-   "price": 1.27843,
-   "chg1d": 0.19,
-   "chg5d": -0.96,
-   "composite": -34.3,
+   "price": 1.27789,
+   "chg1d": 0.14,
+   "chg5d": -1.0,
+   "composite": -23.2,
    "bias": "Bearish",
-   "confidence": 57,
+   "confidence": 43,
    "coverage": "7/7 factors live",
    "supports": [
     "Interest-rate differential",
@@ -133,15 +133,15 @@
      "score": -2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "rates",
@@ -157,21 +157,21 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.3%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.4%."
     }
    ],
-   "expected": -20.2,
-   "expected_bias": "Bearish"
+   "expected": -3.6,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "USDJPY=X",
    "name": "USD/JPY",
    "type": "forex",
    "sub": "",
-   "price": 161.5,
-   "chg1d": -0.4,
-   "chg5d": -0.04,
-   "composite": 53.9,
+   "price": 161.74,
+   "chg1d": -0.25,
+   "chg5d": 0.11,
+   "composite": 59.8,
    "bias": "Strong bullish",
    "confidence": 57,
    "coverage": "7/7 factors live",
@@ -180,8 +180,7 @@
     "Interest-rate differential"
    ],
    "headwinds": [
-    "Treasury and real yields",
-    "Risk appetite"
+    "Treasury and real yields"
    ],
    "factors": [
     {
@@ -214,15 +213,15 @@
      "score": 2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "Inverse effect on this instrument. DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "rates",
@@ -238,10 +237,10 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +1.1%."
+     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +1.3%."
     }
    ],
-   "expected": 39.0,
+   "expected": 47.8,
    "expected_bias": "Strong bullish"
   },
   {
@@ -249,12 +248,12 @@
    "name": "AUD/USD",
    "type": "forex",
    "sub": "",
-   "price": 0.64666,
-   "chg1d": 1.17,
-   "chg5d": -0.4,
-   "composite": -39.0,
-   "bias": "Strong bearish",
-   "confidence": 57,
+   "price": 0.64691,
+   "chg1d": 1.21,
+   "chg5d": -0.36,
+   "composite": -21.5,
+   "bias": "Bearish",
+   "confidence": 43,
    "coverage": "7/7 factors live",
    "supports": [
     "Interest-rate differential",
@@ -262,7 +261,7 @@
    ],
    "headwinds": [
     "US dollar trend",
-    "Risk appetite"
+    "Price trend and momentum"
    ],
    "factors": [
     {
@@ -295,15 +294,15 @@
      "score": -2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.7,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "rates",
@@ -322,20 +321,20 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.8%."
     }
    ],
-   "expected": -25.9,
-   "expected_bias": "Bearish"
+   "expected": 0.4,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "NZDUSD=X",
    "name": "NZD/USD",
    "type": "forex",
    "sub": "",
-   "price": 0.53556,
-   "chg1d": 0.75,
-   "chg5d": 0.12,
-   "composite": -48.3,
-   "bias": "Strong bearish",
-   "confidence": 57,
+   "price": 0.53599,
+   "chg1d": 0.83,
+   "chg5d": 0.2,
+   "composite": -32.5,
+   "bias": "Bearish",
+   "confidence": 43,
    "coverage": "7/7 factors live",
    "supports": [
     "Treasury and real yields"
@@ -375,15 +374,15 @@
      "score": -2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "rates",
@@ -399,27 +398,27 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.3%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.2%."
     }
    ],
-   "expected": -40.2,
-   "expected_bias": "Strong bearish"
+   "expected": -16.5,
+   "expected_bias": "Bearish"
   },
   {
    "symbol": "USDCAD=X",
    "name": "USD/CAD",
    "type": "forex",
    "sub": "",
-   "price": 1.44409,
-   "chg1d": -0.28,
-   "chg5d": 0.24,
-   "composite": 27.6,
+   "price": 1.44205,
+   "chg1d": -0.42,
+   "chg5d": 0.09,
+   "composite": 14.5,
    "bias": "Bullish",
-   "confidence": 57,
+   "confidence": 43,
    "coverage": "7/7 factors live",
    "supports": [
     "US dollar trend",
-    "Risk appetite"
+    "Price trend and momentum"
    ],
    "headwinds": [
     "Interest-rate differential",
@@ -456,15 +455,15 @@
      "score": 2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "Inverse effect on this instrument. DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": 2.0,
+     "score": 0,
      "weight": 1.2,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "rates",
@@ -480,21 +479,21 @@
      "score": 1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +0.7%."
+     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +0.5%."
     }
    ],
-   "expected": 13.8,
-   "expected_bias": "Bullish"
+   "expected": -5.9,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "USDCHF=X",
    "name": "USD/CHF",
    "type": "forex",
    "sub": "",
-   "price": 0.86777,
-   "chg1d": -0.56,
-   "chg5d": 0.31,
-   "composite": 42.2,
+   "price": 0.86859,
+   "chg1d": -0.46,
+   "chg5d": 0.41,
+   "composite": 48.1,
    "bias": "Strong bullish",
    "confidence": 57,
    "coverage": "7/7 factors live",
@@ -503,8 +502,7 @@
     "Price trend and momentum"
    ],
    "headwinds": [
-    "Treasury and real yields",
-    "Risk appetite"
+    "Treasury and real yields"
    ],
    "factors": [
     {
@@ -537,15 +535,15 @@
      "score": 2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "Inverse effect on this instrument. DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "rates",
@@ -561,10 +559,10 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +2.8%."
+     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +2.9%."
     }
    ],
-   "expected": 21.4,
+   "expected": 30.3,
    "expected_bias": "Bullish"
   },
   {
@@ -572,28 +570,27 @@
    "name": "EUR/JPY",
    "type": "forex",
    "sub": "",
-   "price": 173.1,
-   "chg1d": 0.04,
-   "chg5d": -0.44,
-   "composite": 0.0,
+   "price": 172.71,
+   "chg1d": -0.19,
+   "chg5d": -0.67,
+   "composite": 10.5,
    "bias": "Neutral",
-   "confidence": 0,
+   "confidence": 33,
    "coverage": "3/3 factors live",
    "supports": [
     "Interest-rate differential"
    ],
    "headwinds": [
-    "Risk appetite",
     "Price trend and momentum"
    ],
    "factors": [
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.25,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "rates",
@@ -606,42 +603,41 @@
     {
      "key": "trend",
      "name": "Price trend and momentum",
-     "score": -1.0,
+     "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.2%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.4%."
     }
    ],
-   "expected": 7.9,
-   "expected_bias": "Neutral"
+   "expected": 23.6,
+   "expected_bias": "Bullish"
   },
   {
    "symbol": "GBPJPY=X",
    "name": "GBP/JPY",
    "type": "forex",
    "sub": "",
-   "price": 206.44,
-   "chg1d": -0.22,
-   "chg5d": -1.01,
-   "composite": -20.0,
-   "bias": "Bearish",
-   "confidence": 67,
+   "price": 206.7,
+   "chg1d": -0.09,
+   "chg5d": -0.88,
+   "composite": 25.0,
+   "bias": "Bullish",
+   "confidence": 33,
    "coverage": "3/3 factors live",
    "supports": [
     "Interest-rate differential"
    ],
    "headwinds": [
-    "Price trend and momentum",
-    "Risk appetite"
+    "Price trend and momentum"
    ],
    "factors": [
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "rates",
@@ -654,41 +650,40 @@
     {
      "key": "trend",
      "name": "Price trend and momentum",
-     "score": -2.0,
+     "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.2%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.1%."
     }
    ],
-   "expected": -27.5,
-   "expected_bias": "Bearish"
+   "expected": 40.0,
+   "expected_bias": "Strong bullish"
   },
   {
    "symbol": "EURGBP=X",
    "name": "EUR/GBP",
    "type": "forex",
    "sub": "",
-   "price": 0.83847,
-   "chg1d": 0.26,
-   "chg5d": 0.57,
-   "composite": -20.0,
-   "bias": "Bearish",
-   "confidence": 33,
+   "price": 0.83553,
+   "chg1d": -0.09,
+   "chg5d": 0.22,
+   "composite": -46.7,
+   "bias": "Strong bearish",
+   "confidence": 67,
    "coverage": "3/3 factors live",
-   "supports": [
-    "Risk appetite"
-   ],
+   "supports": [],
    "headwinds": [
-    "Interest-rate differential"
+    "Interest-rate differential",
+    "Price trend and momentum"
    ],
    "factors": [
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": 2.0,
+     "score": 0,
      "weight": 0.25,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "rates",
@@ -701,30 +696,29 @@
     {
      "key": "trend",
      "name": "Price trend and momentum",
-     "score": 0.0,
+     "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and below its 200-day average; 20-day move +0.1%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -0.3%."
     }
    ],
-   "expected": -10.0,
-   "expected_bias": "Neutral"
+   "expected": -50.1,
+   "expected_bias": "Strong bearish"
   },
   {
    "symbol": "GC=F",
    "name": "Gold",
    "type": "commodity",
    "sub": "precious",
-   "price": 3663.9,
-   "chg1d": -1.89,
-   "chg5d": -2.13,
-   "composite": -3.0,
-   "bias": "Neutral",
+   "price": 3670.9,
+   "chg1d": -1.71,
+   "chg5d": -1.94,
+   "composite": -14.7,
+   "bias": "Bearish",
    "confidence": 50,
    "coverage": "6/6 factors live",
    "supports": [
-    "Treasury and real yields",
-    "Risk appetite"
+    "Treasury and real yields"
    ],
    "headwinds": [
     "US dollar trend",
@@ -761,15 +755,15 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": 2.0,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "trend",
@@ -777,27 +771,26 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -0.6%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -0.4%."
     }
    ],
-   "expected": 29.3,
-   "expected_bias": "Bullish"
+   "expected": 11.7,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "SI=F",
    "name": "Silver",
    "type": "commodity",
    "sub": "precious",
-   "price": 42.68,
-   "chg1d": -1.48,
-   "chg5d": -1.41,
-   "composite": -3.0,
-   "bias": "Neutral",
+   "price": 43.06,
+   "chg1d": -0.6,
+   "chg5d": -0.54,
+   "composite": -14.7,
+   "bias": "Bearish",
    "confidence": 50,
    "coverage": "6/6 factors live",
    "supports": [
-    "Treasury and real yields",
-    "Risk appetite"
+    "Treasury and real yields"
    ],
    "headwinds": [
     "US dollar trend",
@@ -834,15 +827,15 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": 2.0,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "trend",
@@ -850,27 +843,26 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -3.7%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.8%."
     }
    ],
-   "expected": 29.3,
-   "expected_bias": "Bullish"
+   "expected": 11.7,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "PL=F",
    "name": "Platinum",
    "type": "commodity",
    "sub": "precious",
-   "price": 1293.3,
-   "chg1d": -2.01,
-   "chg5d": 0.4,
-   "composite": -3.0,
-   "bias": "Neutral",
+   "price": 1320.1,
+   "chg1d": 0.02,
+   "chg5d": 2.48,
+   "composite": -14.7,
+   "bias": "Bearish",
    "confidence": 50,
    "coverage": "6/6 factors live",
    "supports": [
-    "Treasury and real yields",
-    "Risk appetite"
+    "Treasury and real yields"
    ],
    "headwinds": [
     "US dollar trend",
@@ -907,15 +899,15 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": 2.0,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "trend",
@@ -923,30 +915,30 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -4.0%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.0%."
     }
    ],
-   "expected": 29.3,
-   "expected_bias": "Bullish"
+   "expected": 11.7,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "HG=F",
    "name": "Copper",
    "type": "commodity",
    "sub": "industrial",
-   "price": 5.4435,
-   "chg1d": 0.59,
-   "chg5d": 1.01,
-   "composite": -65.2,
+   "price": 5.46,
+   "chg1d": 0.9,
+   "chg5d": 1.32,
+   "composite": -46.4,
    "bias": "Strong bearish",
-   "confidence": 71,
+   "confidence": 57,
    "coverage": "7/7 factors live",
    "supports": [
     "Treasury and real yields"
    ],
    "headwinds": [
     "Global growth (stocks, China, copper)",
-    "Risk appetite"
+    "US dollar trend"
    ],
    "factors": [
     {
@@ -979,15 +971,15 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1003,28 +995,28 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -3.2%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.9%."
     }
    ],
-   "expected": -50.2,
-   "expected_bias": "Strong bearish"
+   "expected": -21.9,
+   "expected_bias": "Bearish"
   },
   {
    "symbol": "CL=F",
    "name": "WTI crude oil",
    "type": "commodity",
    "sub": "energy",
-   "price": 80.35,
-   "chg1d": -1.42,
-   "chg5d": 4.08,
-   "composite": -76.5,
+   "price": 80.93,
+   "chg1d": -0.71,
+   "chg5d": 4.83,
+   "composite": -59.8,
    "bias": "Strong bearish",
-   "confidence": 100,
+   "confidence": 80,
    "coverage": "5/5 factors live",
    "supports": [],
    "headwinds": [
     "Global growth (stocks, China, copper)",
-    "Risk appetite"
+    "US dollar trend"
    ],
    "factors": [
     {
@@ -1041,15 +1033,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1065,10 +1057,10 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -3.4%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.7%."
     }
    ],
-   "expected": -71.0,
+   "expected": -45.9,
    "expected_bias": "Strong bearish"
   },
   {
@@ -1076,17 +1068,17 @@
    "name": "Brent crude oil",
    "type": "commodity",
    "sub": "energy",
-   "price": 87.2,
-   "chg1d": -2.74,
-   "chg5d": 2.87,
-   "composite": -76.5,
+   "price": 88.05,
+   "chg1d": -1.8,
+   "chg5d": 3.87,
+   "composite": -59.8,
    "bias": "Strong bearish",
-   "confidence": 100,
+   "confidence": 80,
    "coverage": "5/5 factors live",
    "supports": [],
    "headwinds": [
     "Global growth (stocks, China, copper)",
-    "Risk appetite"
+    "US dollar trend"
    ],
    "factors": [
     {
@@ -1103,15 +1095,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1127,10 +1119,10 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -5.2%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -4.3%."
     }
    ],
-   "expected": -71.0,
+   "expected": -45.9,
    "expected_bias": "Strong bearish"
   },
   {
@@ -1138,19 +1130,19 @@
    "name": "Natural gas",
    "type": "commodity",
    "sub": "energy",
-   "price": 3.579,
-   "chg1d": -0.78,
-   "chg5d": -9.87,
-   "composite": -51.5,
-   "bias": "Strong bearish",
-   "confidence": 80,
+   "price": 3.577,
+   "chg1d": -0.83,
+   "chg5d": -9.92,
+   "composite": -34.8,
+   "bias": "Bearish",
+   "confidence": 60,
    "coverage": "5/5 factors live",
    "supports": [
     "Price trend and momentum"
    ],
    "headwinds": [
     "Global growth (stocks, China, copper)",
-    "Risk appetite"
+    "US dollar trend"
    ],
    "factors": [
     {
@@ -1167,15 +1159,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1194,74 +1186,20 @@
      "detail": "Price is above its 50-day and above its 200-day average; 20-day move +9.5%."
     }
    ],
-   "expected": -46.0,
-   "expected_bias": "Strong bearish"
+   "expected": -20.9,
+   "expected_bias": "Bearish"
   },
   {
    "symbol": "ZW=F",
    "name": "Wheat",
    "type": "commodity",
    "sub": "agri",
-   "price": 548.25,
-   "chg1d": -0.77,
-   "chg5d": 2.52,
-   "composite": -97.6,
+   "price": 551.75,
+   "chg1d": -0.14,
+   "chg5d": 3.18,
+   "composite": -61.9,
    "bias": "Strong bearish",
-   "confidence": 100,
-   "coverage": "4/4 factors live",
-   "supports": [],
-   "headwinds": [
-    "Price trend and momentum",
-    "US dollar trend"
-   ],
-   "factors": [
-    {
-     "key": "usd",
-     "name": "US dollar trend",
-     "score": -2.0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
-    },
-    {
-     "key": "risk",
-     "name": "Risk appetite",
-     "score": -2.0,
-     "weight": 0.5,
-     "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
-    },
-    {
-     "key": "growth",
-     "name": "Global growth (stocks, China, copper)",
-     "score": -1.67,
-     "weight": 0.5,
-     "ok": true,
-     "detail": "Trend scores: US stocks -1, China stocks -2, copper -2. Positive means stronger global growth."
-    },
-    {
-     "key": "trend",
-     "name": "Price trend and momentum",
-     "score": -2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -5.2%."
-    }
-   ],
-   "expected": -100,
-   "expected_bias": "Strong bearish"
-  },
-  {
-   "symbol": "ZC=F",
-   "name": "Corn",
-   "type": "commodity",
-   "sub": "agri",
-   "price": 441.25,
-   "chg1d": -0.06,
-   "chg5d": 3.28,
-   "composite": -76.2,
-   "bias": "Strong bearish",
-   "confidence": 100,
+   "confidence": 75,
    "coverage": "4/4 factors live",
    "supports": [],
    "headwinds": [
@@ -1275,15 +1213,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1299,30 +1237,28 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +0.5%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -4.6%."
     }
    ],
-   "expected": -75.0,
+   "expected": -53.5,
    "expected_bias": "Strong bearish"
   },
   {
-   "symbol": "ZS=F",
-   "name": "Soybeans",
+   "symbol": "ZC=F",
+   "name": "Corn",
    "type": "commodity",
    "sub": "agri",
-   "price": 1265.75,
-   "chg1d": 0.5,
-   "chg5d": 0.12,
-   "composite": -11.9,
-   "bias": "Neutral",
+   "price": 442.0,
+   "chg1d": 0.11,
+   "chg5d": 3.45,
+   "composite": -61.9,
+   "bias": "Strong bearish",
    "confidence": 75,
    "coverage": "4/4 factors live",
-   "supports": [
-    "Price trend and momentum"
-   ],
+   "supports": [],
    "headwinds": [
     "US dollar trend",
-    "Risk appetite"
+    "Price trend and momentum"
    ],
    "factors": [
     {
@@ -1331,15 +1267,71 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 0.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
+    },
+    {
+     "key": "growth",
+     "name": "Global growth (stocks, China, copper)",
+     "score": -1.67,
+     "weight": 0.5,
+     "ok": true,
+     "detail": "Trend scores: US stocks -1, China stocks -2, copper -2. Positive means stronger global growth."
+    },
+    {
+     "key": "trend",
+     "name": "Price trend and momentum",
+     "score": -1.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +0.7%."
+    }
+   ],
+   "expected": -53.5,
+   "expected_bias": "Strong bearish"
+  },
+  {
+   "symbol": "ZS=F",
+   "name": "Soybeans",
+   "type": "commodity",
+   "sub": "agri",
+   "price": 1269.75,
+   "chg1d": 0.81,
+   "chg5d": 0.44,
+   "composite": 2.4,
+   "bias": "Neutral",
+   "confidence": 25,
+   "coverage": "4/4 factors live",
+   "supports": [
+    "Price trend and momentum"
+   ],
+   "headwinds": [
+    "US dollar trend",
+    "Global growth (stocks, China, copper)"
+   ],
+   "factors": [
+    {
+     "key": "usd",
+     "name": "US dollar trend",
+     "score": -2.0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+    },
+    {
+     "key": "risk",
+     "name": "Risk appetite",
+     "score": 0,
+     "weight": 0.5,
+     "ok": true,
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1355,10 +1347,10 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +4.8%."
+     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +5.2%."
     }
    ],
-   "expected": -10.7,
+   "expected": 10.8,
    "expected_bias": "Neutral"
   },
   {
@@ -1366,19 +1358,19 @@
    "name": "Nasdaq 100 futures",
    "type": "index",
    "sub": "growth",
-   "price": 27533.25,
-   "chg1d": 0.54,
-   "chg5d": 4.6,
-   "composite": -32.5,
-   "bias": "Bearish",
-   "confidence": 71,
+   "price": 28081.75,
+   "chg1d": 2.54,
+   "chg5d": 6.68,
+   "composite": -3.6,
+   "bias": "Neutral",
+   "confidence": 43,
    "coverage": "7/7 factors live",
    "supports": [
     "Treasury and real yields"
    ],
    "headwinds": [
-    "Risk appetite",
-    "Global growth (stocks, China, copper)"
+    "Global growth (stocks, China, copper)",
+    "Fed policy and rate expectations"
    ],
    "factors": [
     {
@@ -1411,15 +1403,15 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 2.0,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1432,33 +1424,33 @@
     {
      "key": "trend",
      "name": "Price trend and momentum",
-     "score": -1.0,
+     "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +3.5%."
+     "detail": "Price is above its 50-day and below its 200-day average; 20-day move +5.6%."
     }
    ],
-   "expected": -6.6,
-   "expected_bias": "Neutral"
+   "expected": 36.7,
+   "expected_bias": "Strong bullish"
   },
   {
    "symbol": "ES=F",
    "name": "S&P 500 futures",
    "type": "index",
    "sub": "broad",
-   "price": 7243.5,
-   "chg1d": 0.66,
-   "chg5d": 2.47,
-   "composite": -40.8,
-   "bias": "Strong bearish",
-   "confidence": 71,
+   "price": 7370.0,
+   "chg1d": 2.41,
+   "chg5d": 4.26,
+   "composite": -19.8,
+   "bias": "Bearish",
+   "confidence": 57,
    "coverage": "7/7 factors live",
    "supports": [
     "Treasury and real yields"
    ],
    "headwinds": [
-    "Risk appetite",
-    "Global growth (stocks, China, copper)"
+    "Global growth (stocks, China, copper)",
+    "Price trend and momentum"
    ],
    "factors": [
     {
@@ -1491,15 +1483,15 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 2.0,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1515,30 +1507,30 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +0.6%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +2.4%."
     }
    ],
-   "expected": -19.1,
-   "expected_bias": "Bearish"
+   "expected": 12.4,
+   "expected_bias": "Bullish"
   },
   {
    "symbol": "YM=F",
    "name": "Dow Jones futures",
    "type": "index",
    "sub": "value",
-   "price": 49353.0,
-   "chg1d": 0.78,
-   "chg5d": 0.65,
-   "composite": -47.1,
-   "bias": "Strong bearish",
-   "confidence": 71,
+   "price": 50062.0,
+   "chg1d": 2.23,
+   "chg5d": 2.1,
+   "composite": -29.5,
+   "bias": "Bearish",
+   "confidence": 57,
    "coverage": "7/7 factors live",
    "supports": [
     "Treasury and real yields"
    ],
    "headwinds": [
     "Global growth (stocks, China, copper)",
-    "Risk appetite"
+    "Price trend and momentum"
    ],
    "factors": [
     {
@@ -1571,15 +1563,15 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1595,30 +1587,30 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +0.4%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +1.8%."
     }
    ],
-   "expected": -29.4,
-   "expected_bias": "Bearish"
+   "expected": -3.0,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "RTY=F",
    "name": "Russell 2000 futures",
    "type": "index",
    "sub": "small",
-   "price": 2686.1,
-   "chg1d": 0.58,
-   "chg5d": 1.5,
-   "composite": -34.2,
+   "price": 2712.4,
+   "chg1d": 1.57,
+   "chg5d": 2.49,
+   "composite": -19.2,
    "bias": "Bearish",
-   "confidence": 71,
+   "confidence": 57,
    "coverage": "7/7 factors live",
    "supports": [
     "Treasury and real yields"
    ],
    "headwinds": [
     "Global growth (stocks, China, copper)",
-    "Risk appetite"
+    "Price trend and momentum"
    ],
    "factors": [
     {
@@ -1651,15 +1643,15 @@
      "score": -2.0,
      "weight": 0.5,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1675,27 +1667,27 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +0.9%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +1.8%."
     }
    ],
-   "expected": -8.8,
-   "expected_bias": "Neutral"
+   "expected": 13.7,
+   "expected_bias": "Bullish"
   },
   {
    "symbol": "ZN=F",
    "name": "10-year T-note futures",
    "type": "bond",
    "sub": "",
-   "price": 106.23,
-   "chg1d": -0.13,
-   "chg5d": -0.57,
-   "composite": 29.9,
+   "price": 106.2,
+   "chg1d": -0.16,
+   "chg5d": -0.6,
+   "composite": 19.5,
    "bias": "Bullish",
-   "confidence": 50,
+   "confidence": 33,
    "coverage": "6/6 factors live",
    "supports": [
     "Treasury and real yields",
-    "Risk appetite"
+    "Global growth (stocks, China, copper)"
    ],
    "headwinds": [
     "Fed policy and rate expectations"
@@ -1728,10 +1720,10 @@
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": 2.0,
+     "score": 0,
      "weight": 0.75,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1750,7 +1742,7 @@
      "detail": "Price is above its 50-day and below its 200-day average; 20-day move +0.3%."
     }
    ],
-   "expected": 62.1,
+   "expected": 46.5,
    "expected_bias": "Strong bullish"
   },
   {
@@ -1758,16 +1750,16 @@
    "name": "30-year T-bond futures",
    "type": "bond",
    "sub": "",
-   "price": 106.44,
-   "chg1d": -0.61,
-   "chg5d": -1.82,
-   "composite": 19.5,
-   "bias": "Bullish",
-   "confidence": 50,
+   "price": 106.47,
+   "chg1d": -0.58,
+   "chg5d": -1.79,
+   "composite": 9.2,
+   "bias": "Neutral",
+   "confidence": 33,
    "coverage": "6/6 factors live",
    "supports": [
     "Treasury and real yields",
-    "Risk appetite"
+    "Global growth (stocks, China, copper)"
    ],
    "headwinds": [
     "Price trend and momentum",
@@ -1801,10 +1793,10 @@
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": 2.0,
+     "score": 0,
      "weight": 0.75,
      "ok": true,
-     "detail": "Inverse effect on this instrument. VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "Inverse effect on this instrument. VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1820,23 +1812,23 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +0.1%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +0.2%."
     }
    ],
-   "expected": 46.5,
-   "expected_bias": "Strong bullish"
+   "expected": 31.1,
+   "expected_bias": "Bullish"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin",
    "type": "crypto",
    "sub": "",
-   "price": 44202.48,
-   "chg1d": -1.27,
-   "chg5d": -7.11,
-   "composite": -28.1,
+   "price": 45485.87,
+   "chg1d": 1.59,
+   "chg5d": -4.41,
+   "composite": -12.3,
    "bias": "Bearish",
-   "confidence": 62,
+   "confidence": 50,
    "coverage": "8/8 factors live",
    "supports": [
     "Crypto sentiment",
@@ -1844,7 +1836,7 @@
    ],
    "headwinds": [
     "Price trend and momentum",
-    "Risk appetite"
+    "US dollar trend"
    ],
    "factors": [
     {
@@ -1877,15 +1869,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -1909,10 +1901,10 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -25.5%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -23.3%."
     }
    ],
-   "expected": -11.9,
+   "expected": 11.8,
    "expected_bias": "Neutral"
   },
   {
@@ -1920,20 +1912,20 @@
    "name": "Ethereum",
    "type": "crypto",
    "sub": "",
-   "price": 1422.93,
-   "chg1d": -0.86,
-   "chg5d": -3.17,
-   "composite": -37.9,
-   "bias": "Strong bearish",
-   "confidence": 67,
+   "price": 1493.84,
+   "chg1d": 4.08,
+   "chg5d": 1.65,
+   "composite": -17.5,
+   "bias": "Bearish",
+   "confidence": 56,
    "coverage": "9/9 factors live",
    "supports": [
     "Crypto sentiment",
     "Treasury and real yields"
    ],
    "headwinds": [
-    "Price trend and momentum",
-    "Bitcoin lead"
+    "Bitcoin lead",
+    "US dollar trend"
    ],
    "factors": [
     {
@@ -1966,15 +1958,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2003,26 +1995,26 @@
     {
      "key": "trend",
      "name": "Price trend and momentum",
-     "score": -2.0,
+     "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -13.6%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -9.2%."
     }
    ],
-   "expected": -23.9,
-   "expected_bias": "Bearish"
+   "expected": 6.7,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "SOL-USD",
    "name": "Solana",
    "type": "crypto",
    "sub": "",
-   "price": 54.92,
-   "chg1d": -1.91,
-   "chg5d": -4.44,
-   "composite": -37.9,
-   "bias": "Strong bearish",
-   "confidence": 67,
+   "price": 57.23,
+   "chg1d": 2.22,
+   "chg5d": -0.43,
+   "composite": -24.3,
+   "bias": "Bearish",
+   "confidence": 56,
    "coverage": "9/9 factors live",
    "supports": [
     "Crypto sentiment",
@@ -2063,15 +2055,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2103,23 +2095,23 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -22.1%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -18.8%."
     }
    ],
-   "expected": -23.9,
-   "expected_bias": "Bearish"
+   "expected": -3.5,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "XRP-USD",
    "name": "XRP",
    "type": "crypto",
    "sub": "",
-   "price": 0.7557,
-   "chg1d": -0.7,
-   "chg5d": -3.85,
-   "composite": -37.9,
-   "bias": "Strong bearish",
-   "confidence": 67,
+   "price": 0.7683,
+   "chg1d": 0.95,
+   "chg5d": -2.24,
+   "composite": -24.3,
+   "bias": "Bearish",
+   "confidence": 56,
    "coverage": "9/9 factors live",
    "supports": [
     "Crypto sentiment",
@@ -2160,15 +2152,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2200,23 +2192,23 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -19.5%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -18.2%."
     }
    ],
-   "expected": -23.9,
-   "expected_bias": "Bearish"
+   "expected": -3.5,
+   "expected_bias": "Neutral"
   },
   {
    "symbol": "BNB-USD",
    "name": "BNB",
    "type": "crypto",
    "sub": "",
-   "price": 429.62,
-   "chg1d": -1.19,
-   "chg5d": -4.42,
-   "composite": -37.9,
-   "bias": "Strong bearish",
-   "confidence": 67,
+   "price": 442.39,
+   "chg1d": 1.75,
+   "chg5d": -1.58,
+   "composite": -24.3,
+   "bias": "Bearish",
+   "confidence": 56,
    "coverage": "9/9 factors live",
    "supports": [
     "Crypto sentiment",
@@ -2257,15 +2249,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar."
+     "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
     },
     {
      "key": "risk",
      "name": "Risk appetite",
-     "score": -2.0,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on."
+     "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on."
     },
     {
      "key": "growth",
@@ -2297,11 +2289,11 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -22.1%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -19.8%."
     }
    ],
-   "expected": -23.9,
-   "expected_bias": "Bearish"
+   "expected": -3.5,
+   "expected_bias": "Neutral"
   }
  ],
  "drivers": [
@@ -2330,14 +2322,14 @@
    "key": "usd",
    "name": "US dollar trend",
    "score": -2.0,
-   "detail": "DXY 106.10, above its 50-day average, +2.1% in 1 month. Positive means a weaker dollar.",
+   "detail": "DXY 106.33, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar.",
    "ok": true
   },
   {
    "key": "risk",
    "name": "Risk appetite",
-   "score": -2.0,
-   "detail": "VIX 20.9, S&P 500 -8.0% from its 3-month high. Positive means risk-on.",
+   "score": 0,
+   "detail": "VIX 17.6, S&P 500 -6.6% from its 3-month high. Positive means risk-on.",
    "ok": true
   },
   {
@@ -3928,37 +3920,37 @@
   },
   {
    "date": "2026-12-18",
-   "EURUSD=X": -66.7,
-   "GBPUSD=X": -34.3,
-   "USDJPY=X": 53.9,
-   "AUDUSD=X": -39.0,
-   "NZDUSD=X": -48.3,
-   "USDCAD=X": 27.6,
-   "USDCHF=X": 42.2,
-   "EURJPY=X": 0.0,
-   "GBPJPY=X": -20.0,
-   "EURGBP=X": -20.0,
-   "GC=F": -3.0,
-   "SI=F": -3.0,
-   "PL=F": -3.0,
-   "HG=F": -65.2,
-   "CL=F": -76.5,
-   "BZ=F": -76.5,
-   "NG=F": -51.5,
-   "ZW=F": -97.6,
-   "ZC=F": -76.2,
-   "ZS=F": -11.9,
-   "NQ=F": -32.5,
-   "ES=F": -40.8,
-   "YM=F": -47.1,
-   "RTY=F": -34.2,
-   "ZN=F": 29.9,
-   "ZB=F": 19.5,
-   "BTC-USD": -28.1,
-   "ETH-USD": -37.9,
-   "SOL-USD": -37.9,
-   "XRP-USD": -37.9,
-   "BNB-USD": -37.9
+   "EURUSD=X": -58.1,
+   "GBPUSD=X": -23.2,
+   "USDJPY=X": 59.8,
+   "AUDUSD=X": -21.5,
+   "NZDUSD=X": -32.5,
+   "USDCAD=X": 14.5,
+   "USDCHF=X": 48.1,
+   "EURJPY=X": 10.5,
+   "GBPJPY=X": 25.0,
+   "EURGBP=X": -46.7,
+   "GC=F": -14.7,
+   "SI=F": -14.7,
+   "PL=F": -14.7,
+   "HG=F": -46.4,
+   "CL=F": -59.8,
+   "BZ=F": -59.8,
+   "NG=F": -34.8,
+   "ZW=F": -61.9,
+   "ZC=F": -61.9,
+   "ZS=F": 2.4,
+   "NQ=F": -3.6,
+   "ES=F": -19.8,
+   "YM=F": -29.5,
+   "RTY=F": -19.2,
+   "ZN=F": 19.5,
+   "ZB=F": 9.2,
+   "BTC-USD": -12.3,
+   "ETH-USD": -17.5,
+   "SOL-USD": -24.3,
+   "XRP-USD": -24.3,
+   "BNB-USD": -24.3
   }
  ]
 }
