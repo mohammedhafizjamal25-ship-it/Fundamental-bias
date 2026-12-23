@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-22 22:17",
+ "generated_utc": "2026-12-23 02:44",
  "demo": false,
  "market": {
-  "gold": 3615.8,
-  "dxy": 106.13,
-  "btc": 48609.0,
+  "gold": 3625.7,
+  "dxy": 106.17,
+  "btc": 46969.0,
   "us10y": 5.02,
   "real10y": 2.87
  },
  "assets": {
   "gold": {
-   "composite": -44.4,
+   "composite": -38.9,
    "bias": "Strong bearish",
-   "expected": -68.0,
+   "expected": -59.8,
    "expected_bias": "Strong bearish",
    "confidence": 57,
    "factors": [
@@ -46,7 +46,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 106.13, above its 50d average (103.53), +1.7% in 1m. 60d correlation with gold: -0.21."
+     "detail": "DXY 106.17, above its 50d average (103.53), +1.8% in 1m. 60d correlation with gold: -0.21."
     },
     {
      "key": "risk",
@@ -59,10 +59,10 @@
     {
      "key": "demand",
      "name": "Central banks, ETFs, physical demand",
-     "score": 0.0,
+     "score": 1.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Central-bank buying input +1 (structural net buying since 2022; edit manual.json). GLD -1.0% in 1m, volume x1.01. IBIT -23.2% in 1m, volume x1.45 vs 3m avg."
+     "detail": "Central-bank buying input +1 (structural net buying since 2022; edit manual.json). GLD +2.6% in 1m, volume x1.02. IBIT -23.5% in 1m, volume x1.47 vs 3m avg."
     },
     {
      "key": "sentiment",
@@ -70,10 +70,12 @@
      "score": -1.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 27th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 12. Crowded positioning is treated as a contrarian warning."
+     "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 27th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 10. Crowded positioning is treated as a contrarian warning."
     }
    ],
-   "supports": [],
+   "supports": [
+    "Central banks, ETFs, physical demand"
+   ],
    "headwinds": [
     "US dollar (DXY)",
     "Treasury and real yields"
@@ -117,7 +119,7 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.13, above its 50d average (103.53), +1.7% in 1m. 60d correlation with gold: -0.21."
+     "detail": "DXY 106.17, above its 50d average (103.53), +1.8% in 1m. 60d correlation with gold: -0.21."
     },
     {
      "key": "risk",
@@ -133,7 +135,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Central-bank buying input +1 (structural net buying since 2022; edit manual.json). GLD -1.0% in 1m, volume x1.01. IBIT -23.2% in 1m, volume x1.45 vs 3m avg."
+     "detail": "Central-bank buying input +1 (structural net buying since 2022; edit manual.json). GLD +2.6% in 1m, volume x1.02. IBIT -23.5% in 1m, volume x1.47 vs 3m avg."
     },
     {
      "key": "sentiment",
@@ -141,7 +143,7 @@
      "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 27th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 12. Crowded positioning is treated as a contrarian warning."
+     "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 27th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 10. Crowded positioning is treated as a contrarian warning."
     }
    ],
    "supports": [],
@@ -398,6 +400,11 @@
   {
    "date": "2026-12-22",
    "gold": -44.4,
+   "btc": -44.4
+  },
+  {
+   "date": "2026-12-23",
+   "gold": -38.9,
    "btc": -44.4
   }
  ]
