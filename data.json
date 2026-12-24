@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-23 16:38",
+ "generated_utc": "2026-12-24 08:27",
  "demo": false,
  "market": {
-  "gold": 3601.5,
-  "dxy": 106.37,
-  "btc": 46825.0,
+  "gold": 3667.0,
+  "dxy": 106.28,
+  "btc": 48042.0,
   "us10y": 5.02,
-  "real10y": 2.87
+  "real10y": 2.86
  },
  "assets": {
   "gold": {
-   "composite": -44.4,
+   "composite": -38.9,
    "bias": "Strong bearish",
-   "expected": -68.0,
+   "expected": -59.8,
    "expected_bias": "Strong bearish",
    "confidence": 57,
    "factors": [
@@ -22,7 +22,7 @@
      "score": -1.33,
      "weight": 1.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.86% (+72bp). Market is pricing hikes. 2y moved +23bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.85% (+71bp). Market is pricing hikes. 2y moved +22bp in 1 month."
     },
     {
      "key": "yields",
@@ -30,7 +30,7 @@
      "score": -1.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "10y real yield 2.87% (+10bp in 1m), 10y nominal 5.02% (+10bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.86% (+7bp in 1m), 10y nominal 5.02% (+10bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -46,7 +46,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 106.37, above its 50d average (103.54), +2.0% in 1m. 60d correlation with gold: -0.21."
+     "detail": "DXY 106.28, above its 50d average (103.69), +2.5% in 1m. 60d correlation with gold: -0.21."
     },
     {
      "key": "risk",
@@ -54,15 +54,15 @@
      "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 16.5, S&P 500 -6.2% from 3m high. Fear lifts gold, hurts BTC."
+     "detail": "VIX 15.7, S&P 500 -5.6% from 3m high. Fear lifts gold, hurts BTC."
     },
     {
      "key": "demand",
      "name": "Central banks, ETFs, physical demand",
-     "score": 0.0,
+     "score": 1.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Central-bank buying input +1 (structural net buying since 2022; edit manual.json). GLD -1.3% in 1m, volume x0.99. IBIT -23.4% in 1m, volume x1.43 vs 3m avg."
+     "detail": "Central-bank buying input +1 (structural net buying since 2022; edit manual.json). GLD +1.8% in 1m, volume x0.99. IBIT -21.0% in 1m, volume x1.44 vs 3m avg."
     },
     {
      "key": "sentiment",
@@ -70,10 +70,12 @@
      "score": -1.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 27th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 10. Crowded positioning is treated as a contrarian warning."
+     "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 26th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 13. Crowded positioning is treated as a contrarian warning."
     }
    ],
-   "supports": [],
+   "supports": [
+    "Central banks, ETFs, physical demand"
+   ],
    "headwinds": [
     "US dollar (DXY)",
     "Treasury and real yields"
@@ -93,7 +95,7 @@
      "score": -1.33,
      "weight": 1.5,
      "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.86% (+72bp). Market is pricing hikes. 2y moved +23bp in 1 month."
+     "detail": "Fed funds 4.14%, 2y yield 4.85% (+71bp). Market is pricing hikes. 2y moved +22bp in 1 month."
     },
     {
      "key": "yields",
@@ -101,7 +103,7 @@
      "score": -1.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "10y real yield 2.87% (+10bp in 1m), 10y nominal 5.02% (+10bp). Falling real yields support gold and BTC."
+     "detail": "10y real yield 2.86% (+7bp in 1m), 10y nominal 5.02% (+10bp). Falling real yields support gold and BTC."
     },
     {
      "key": "macro",
@@ -117,7 +119,7 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.37, above its 50d average (103.54), +2.0% in 1m. 60d correlation with gold: -0.21."
+     "detail": "DXY 106.28, above its 50d average (103.69), +2.5% in 1m. 60d correlation with gold: -0.21."
     },
     {
      "key": "risk",
@@ -125,7 +127,7 @@
      "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 16.5, S&P 500 -6.2% from 3m high. Fear lifts gold, hurts BTC."
+     "detail": "VIX 15.7, S&P 500 -5.6% from 3m high. Fear lifts gold, hurts BTC."
     },
     {
      "key": "demand",
@@ -133,7 +135,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Central-bank buying input +1 (structural net buying since 2022; edit manual.json). GLD -1.3% in 1m, volume x0.99. IBIT -23.4% in 1m, volume x1.43 vs 3m avg."
+     "detail": "Central-bank buying input +1 (structural net buying since 2022; edit manual.json). GLD +1.8% in 1m, volume x0.99. IBIT -21.0% in 1m, volume x1.44 vs 3m avg."
     },
     {
      "key": "sentiment",
@@ -141,7 +143,7 @@
      "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 27th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 10. Crowded positioning is treated as a contrarian warning."
+     "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 26th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 13. Crowded positioning is treated as a contrarian warning."
     }
    ],
    "supports": [],
@@ -403,6 +405,11 @@
   {
    "date": "2026-12-23",
    "gold": -44.4,
+   "btc": -44.4
+  },
+  {
+   "date": "2026-12-24",
+   "gold": -38.9,
    "btc": -44.4
   }
  ]
