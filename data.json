@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-24 15:51",
+ "generated_utc": "2026-12-25 20:48",
  "demo": false,
  "market": {
-  "gold": 3653.5,
-  "dxy": 106.05,
-  "btc": 49360.0,
+  "gold": 3646.7,
+  "dxy": 106.06,
+  "btc": 49369.0,
   "us10y": 5.02,
   "real10y": 2.86
  },
@@ -12,7 +12,7 @@
   "gold": {
    "composite": -38.9,
    "bias": "Strong bearish",
-   "expected": -59.8,
+   "expected": -54.1,
    "expected_bias": "Strong bearish",
    "confidence": 57,
    "factors": [
@@ -46,7 +46,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 106.05, above its 50d average (103.69), +2.3% in 1m. 60d correlation with gold: -0.22."
+     "detail": "DXY 106.06, above its 50d average (103.69), +2.3% in 1m. 60d correlation with gold: -0.22."
     },
     {
      "key": "risk",
@@ -54,7 +54,7 @@
      "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 15.1, S&P 500 -5.0% from 3m high. Fear lifts gold, hurts BTC."
+     "detail": "VIX 14.8, S&P 500 -5.0% from 3m high. Fear lifts gold, hurts BTC."
     },
     {
      "key": "demand",
@@ -62,7 +62,7 @@
      "score": 1.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Central-bank buying input +1 (structural net buying since 2022; edit manual.json). GLD +1.7% in 1m, volume x0.91. IBIT -18.0% in 1m, volume x1.41 vs 3m avg."
+     "detail": "Central-bank buying input +1 (structural net buying since 2022; edit manual.json). GLD +1.5% in 1m, volume x0.92. IBIT -17.5% in 1m, volume x1.43 vs 3m avg."
     },
     {
      "key": "sentiment",
@@ -70,7 +70,7 @@
      "score": -1.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 26th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 13. Crowded positioning is treated as a contrarian warning."
+     "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 26th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 15. Crowded positioning is treated as a contrarian warning."
     }
    ],
    "supports": [
@@ -83,9 +83,9 @@
    "coverage": "7/7 factors live"
   },
   "btc": {
-   "composite": -44.4,
+   "composite": -36.1,
    "bias": "Strong bearish",
-   "expected": -48.5,
+   "expected": -41.7,
    "expected_bias": "Strong bearish",
    "confidence": 57,
    "factors": [
@@ -119,15 +119,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.05, above its 50d average (103.69), +2.3% in 1m. 60d correlation with gold: -0.22."
+     "detail": "DXY 106.06, above its 50d average (103.69), +2.3% in 1m. 60d correlation with gold: -0.22."
     },
     {
      "key": "risk",
      "name": "Geopolitical risk and safe haven",
-     "score": 0,
+     "score": 1,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 15.1, S&P 500 -5.0% from 3m high. Fear lifts gold, hurts BTC."
+     "detail": "VIX 14.8, S&P 500 -5.0% from 3m high. Fear lifts gold, hurts BTC."
     },
     {
      "key": "demand",
@@ -135,7 +135,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Central-bank buying input +1 (structural net buying since 2022; edit manual.json). GLD +1.7% in 1m, volume x0.91. IBIT -18.0% in 1m, volume x1.41 vs 3m avg."
+     "detail": "Central-bank buying input +1 (structural net buying since 2022; edit manual.json). GLD +1.5% in 1m, volume x0.92. IBIT -17.5% in 1m, volume x1.43 vs 3m avg."
     },
     {
      "key": "sentiment",
@@ -143,10 +143,12 @@
      "score": 0.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 26th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 13. Crowded positioning is treated as a contrarian warning."
+     "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 26th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 15. Crowded positioning is treated as a contrarian warning."
     }
    ],
-   "supports": [],
+   "supports": [
+    "Geopolitical risk and safe haven"
+   ],
    "headwinds": [
     "Central banks, ETFs, physical demand",
     "US dollar (DXY)"
@@ -411,6 +413,11 @@
    "date": "2026-12-24",
    "gold": -38.9,
    "btc": -44.4
+  },
+  {
+   "date": "2026-12-25",
+   "gold": -38.9,
+   "btc": -36.1
   }
  ]
 }
