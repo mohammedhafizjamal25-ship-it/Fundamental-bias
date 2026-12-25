@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24 21:03",
+ "generated_utc": "2026-12-25 01:19",
  "demo": false,
  "instruments": [
   {
@@ -7,9 +7,9 @@
    "name": "EUR/USD",
    "type": "forex",
    "sub": "",
-   "price": 1.07078,
-   "chg1d": 0.04,
-   "chg5d": 0.34,
+   "price": 1.07032,
+   "chg1d": 0.27,
+   "chg5d": -0.26,
    "composite": -41.9,
    "bias": "Strong bearish",
    "confidence": 44,
@@ -92,7 +92,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.4%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.5%."
     }
    ],
    "expected": -34.4,
@@ -103,9 +103,9 @@
    "name": "GBP/USD",
    "type": "forex",
    "sub": "",
-   "price": 1.27889,
-   "chg1d": -0.07,
-   "chg5d": 0.22,
+   "price": 1.27797,
+   "chg1d": 0.23,
+   "chg5d": -0.1,
    "composite": -30.1,
    "bias": "Bearish",
    "confidence": 44,
@@ -200,9 +200,9 @@
    "name": "USD/JPY",
    "type": "forex",
    "sub": "",
-   "price": 161.91,
-   "chg1d": 0.19,
-   "chg5d": -0.15,
+   "price": 161.92,
+   "chg1d": 0.07,
+   "chg5d": 0.27,
    "composite": 69.2,
    "bias": "Strong bullish",
    "confidence": 67,
@@ -275,7 +275,7 @@
      "score": 2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "Short rates: USD 4.14% vs JPY 0.30% (+3.84 pts). Higher carry favours the first currency. The 10-year spread (USD minus JPY) moved +21bp in about 3 months. Rate data is up to 1119 days old."
+     "detail": "Short rates: USD 4.14% vs JPY 0.30% (+3.84 pts). Higher carry favours the first currency. The 10-year spread (USD minus JPY) moved +21bp in about 3 months. Rate data is up to 1120 days old."
     },
     {
      "key": "trend",
@@ -294,9 +294,9 @@
    "name": "AUD/USD",
    "type": "forex",
    "sub": "",
-   "price": 0.65176,
-   "chg1d": 0.19,
-   "chg5d": 1.96,
+   "price": 0.65189,
+   "chg1d": 0.24,
+   "chg5d": 1.13,
    "composite": -25.1,
    "bias": "Bearish",
    "confidence": 44,
@@ -380,7 +380,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.7%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.8%."
     }
    ],
    "expected": -25.0,
@@ -391,10 +391,10 @@
    "name": "NZD/USD",
    "type": "forex",
    "sub": "",
-   "price": 0.5392,
-   "chg1d": 0.04,
-   "chg5d": 1.43,
-   "composite": -26.5,
+   "price": 0.53911,
+   "chg1d": 0.26,
+   "chg5d": 0.82,
+   "composite": -19.7,
    "bias": "Bearish",
    "confidence": 44,
    "coverage": "9/9 factors live",
@@ -469,18 +469,18 @@
      "score": 1,
      "weight": 2.0,
      "ok": true,
-     "detail": "Short rates: NZD 4.33% vs USD 4.14% (+0.19 pts). Higher carry favours the first currency. The 10-year spread (NZD minus USD) moved +16bp in about 3 months. Rate data is up to 753 days old."
+     "detail": "Short rates: NZD 4.33% vs USD 4.14% (+0.19 pts). Higher carry favours the first currency. The 10-year spread (NZD minus USD) moved +16bp in about 3 months. Rate data is up to 754 days old."
     },
     {
      "key": "trend",
      "name": "Price trend and momentum",
-     "score": -2.0,
+     "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.7%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.5%."
     }
    ],
-   "expected": -22.3,
+   "expected": -12.1,
    "expected_bias": "Bearish"
   },
   {
@@ -488,9 +488,9 @@
    "name": "USD/CAD",
    "type": "forex",
    "sub": "",
-   "price": 1.43484,
-   "chg1d": 0.04,
-   "chg5d": -0.91,
+   "price": 1.4331,
+   "chg1d": -0.25,
+   "chg5d": -0.74,
    "composite": 21.6,
    "bias": "Bullish",
    "confidence": 44,
@@ -566,7 +566,7 @@
      "score": -1,
      "weight": 2.0,
      "ok": true,
-     "detail": "Short rates: USD 4.14% vs CAD 5.25% (-1.11 pts). Higher carry favours the first currency. The 10-year spread (USD minus CAD) moved -11bp in about 3 months. Rate data is up to 1119 days old."
+     "detail": "Short rates: USD 4.14% vs CAD 5.25% (-1.11 pts). Higher carry favours the first currency. The 10-year spread (USD minus CAD) moved -11bp in about 3 months. Rate data is up to 1120 days old."
     },
     {
      "key": "trend",
@@ -574,7 +574,7 @@
      "score": 1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +0.9%."
+     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +0.6%."
     }
    ],
    "expected": 22.7,
@@ -585,9 +585,9 @@
    "name": "USD/CHF",
    "type": "forex",
    "sub": "",
-   "price": 0.86261,
-   "chg1d": -0.26,
-   "chg5d": -1.15,
+   "price": 0.8617,
+   "chg1d": -0.43,
+   "chg5d": -0.59,
    "composite": 59.2,
    "bias": "Strong bullish",
    "confidence": 67,
@@ -668,7 +668,7 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +3.8%."
+     "detail": "Price is above its 50-day and above its 200-day average; 20-day move +3.3%."
     }
    ],
    "expected": 59.6,
@@ -679,9 +679,9 @@
    "name": "EUR/JPY",
    "type": "forex",
    "sub": "",
-   "price": 173.3,
-   "chg1d": 0.21,
-   "chg5d": 0.15,
+   "price": 173.2,
+   "chg1d": 0.3,
+   "chg5d": -0.05,
    "composite": 39.5,
    "bias": "Strong bullish",
    "confidence": 67,
@@ -708,7 +708,7 @@
      "score": 2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "Short rates: EUR 2.75% vs JPY 0.30% (+2.45 pts). Higher carry favours the first currency. The 10-year spread (EUR minus JPY) moved +41bp in about 3 months. Rate data is up to 1119 days old."
+     "detail": "Short rates: EUR 2.75% vs JPY 0.30% (+2.45 pts). Higher carry favours the first currency. The 10-year spread (EUR minus JPY) moved +41bp in about 3 months. Rate data is up to 1120 days old."
     },
     {
      "key": "trend",
@@ -716,7 +716,7 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -0.8%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -0.9%."
     }
    ],
    "expected": 46.1,
@@ -727,9 +727,9 @@
    "name": "GBP/JPY",
    "type": "forex",
    "sub": "",
-   "price": 207.03,
-   "chg1d": 0.12,
-   "chg5d": 0.07,
+   "price": 206.9,
+   "chg1d": 0.31,
+   "chg5d": 0.16,
    "composite": 40.0,
    "bias": "Strong bullish",
    "confidence": 67,
@@ -756,7 +756,7 @@
      "score": 2.0,
      "weight": 2.0,
      "ok": true,
-     "detail": "Short rates: GBP 3.98% vs JPY 0.30% (+3.68 pts). Higher carry favours the first currency. The 10-year spread (GBP minus JPY) moved +51bp in about 3 months. Rate data is up to 1119 days old."
+     "detail": "Short rates: GBP 3.98% vs JPY 0.30% (+3.68 pts). Higher carry favours the first currency. The 10-year spread (GBP minus JPY) moved +51bp in about 3 months. Rate data is up to 1120 days old."
     },
     {
      "key": "trend",
@@ -764,7 +764,7 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -0.8%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -0.9%."
     }
    ],
    "expected": 47.5,
@@ -775,9 +775,9 @@
    "name": "EUR/GBP",
    "type": "forex",
    "sub": "",
-   "price": 0.83683,
-   "chg1d": 0.06,
-   "chg5d": 0.07,
+   "price": 0.8369,
+   "chg1d": -0.02,
+   "chg5d": -0.23,
    "composite": -30.0,
    "bias": "Bearish",
    "confidence": 67,
@@ -1200,7 +1200,7 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move +3.4%."
     }
    ],
-   "expected": -5.8,
+   "expected": -7.5,
    "expected_bias": "Neutral"
   },
   {
@@ -1289,7 +1289,7 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move -3.3%."
     }
    ],
-   "expected": -1.2,
+   "expected": -3.2,
    "expected_bias": "Neutral"
   },
   {
@@ -1378,7 +1378,7 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move -6.8%."
     }
    ],
-   "expected": -1.2,
+   "expected": -3.2,
    "expected_bias": "Neutral"
   },
   {
@@ -1467,7 +1467,7 @@
      "detail": "Price is below its 50-day and above its 200-day average; 20-day move -4.4%."
     }
    ],
-   "expected": 3.6,
+   "expected": 1.5,
    "expected_bias": "Neutral"
   },
   {
@@ -1524,7 +1524,7 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.7%."
     }
    ],
-   "expected": -29.8,
+   "expected": -31.0,
    "expected_bias": "Bearish"
   },
   {
@@ -1581,7 +1581,7 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move +1.4%."
     }
    ],
-   "expected": -29.8,
+   "expected": -31.0,
    "expected_bias": "Bearish"
   },
   {
@@ -1637,7 +1637,7 @@
      "detail": "Price is above its 50-day and above its 200-day average; 20-day move +2.6%."
     }
    ],
-   "expected": 2.4,
+   "expected": 1.2,
    "expected_bias": "Neutral"
   },
   {
@@ -1742,7 +1742,7 @@
      "detail": "Price is above its 50-day and below its 200-day average; 20-day move +8.3%."
     }
    ],
-   "expected": 2.9,
+   "expected": -2.9,
    "expected_bias": "Neutral"
   },
   {
@@ -1847,7 +1847,7 @@
      "detail": "Price is above its 50-day and above its 200-day average; 20-day move +4.1%."
     }
    ],
-   "expected": 7.8,
+   "expected": 4.4,
    "expected_bias": "Neutral"
   },
   {
@@ -1952,7 +1952,7 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move +1.3%."
     }
    ],
-   "expected": -2.8,
+   "expected": -4.0,
    "expected_bias": "Neutral"
   },
   {
@@ -2057,7 +2057,7 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move +0.5%."
     }
    ],
-   "expected": -10.2,
+   "expected": -11.4,
    "expected_bias": "Neutral"
   },
   {
@@ -2143,7 +2143,7 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.2%."
     }
    ],
-   "expected": -67.3,
+   "expected": -66.9,
    "expected_bias": "Strong bearish"
   },
   {
@@ -2229,7 +2229,7 @@
      "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.7%."
     }
    ],
-   "expected": -67.3,
+   "expected": -62.6,
    "expected_bias": "Strong bearish"
   },
   {
@@ -2237,9 +2237,9 @@
    "name": "Bitcoin",
    "type": "crypto",
    "sub": "",
-   "price": 48539.58,
-   "chg1d": 3.28,
-   "chg5d": 3.17,
+   "price": 49396.37,
+   "chg1d": 5.1,
+   "chg5d": 4.99,
    "composite": -6.5,
    "bias": "Neutral",
    "confidence": 36,
@@ -2307,7 +2307,7 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Crypto Fear and Greed 13. Extreme fear counts as a contrarian positive, extreme greed as a negative."
+     "detail": "Crypto Fear and Greed 15. Extreme fear counts as a contrarian positive, extreme greed as a negative."
     },
     {
      "key": "liquidity",
@@ -2339,10 +2339,10 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +7.0%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +8.9%."
     }
    ],
-   "expected": -2.9,
+   "expected": -3.2,
    "expected_bias": "Neutral"
   },
   {
@@ -2350,9 +2350,9 @@
    "name": "Ethereum",
    "type": "crypto",
    "sub": "",
-   "price": 1545.6,
-   "chg1d": 1.41,
-   "chg5d": -1.14,
+   "price": 1564.14,
+   "chg1d": 2.63,
+   "chg5d": 0.05,
    "composite": -5.9,
    "bias": "Neutral",
    "confidence": 33,
@@ -2420,7 +2420,7 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Crypto Fear and Greed 13. Extreme fear counts as a contrarian positive, extreme greed as a negative."
+     "detail": "Crypto Fear and Greed 15. Extreme fear counts as a contrarian positive, extreme greed as a negative."
     },
     {
      "key": "btc",
@@ -2460,10 +2460,10 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +9.4%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +10.7%."
     }
    ],
-   "expected": -0.3,
+   "expected": -0.5,
    "expected_bias": "Neutral"
   },
   {
@@ -2471,9 +2471,9 @@
    "name": "Solana",
    "type": "crypto",
    "sub": "",
-   "price": 60.27,
-   "chg1d": 1.9,
-   "chg5d": -0.02,
+   "price": 61.44,
+   "chg1d": 3.88,
+   "chg5d": 1.92,
    "composite": -5.9,
    "bias": "Neutral",
    "confidence": 33,
@@ -2541,7 +2541,7 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Crypto Fear and Greed 13. Extreme fear counts as a contrarian positive, extreme greed as a negative."
+     "detail": "Crypto Fear and Greed 15. Extreme fear counts as a contrarian positive, extreme greed as a negative."
     },
     {
      "key": "btc",
@@ -2581,10 +2581,10 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +4.7%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +6.7%."
     }
    ],
-   "expected": 2.2,
+   "expected": 1.9,
    "expected_bias": "Neutral"
   },
   {
@@ -2592,9 +2592,9 @@
    "name": "XRP",
    "type": "crypto",
    "sub": "",
-   "price": 0.7983,
-   "chg1d": 3.06,
-   "chg5d": 0.59,
+   "price": 0.8135,
+   "chg1d": 5.03,
+   "chg5d": 2.51,
    "composite": -5.9,
    "bias": "Neutral",
    "confidence": 33,
@@ -2662,7 +2662,7 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Crypto Fear and Greed 13. Extreme fear counts as a contrarian positive, extreme greed as a negative."
+     "detail": "Crypto Fear and Greed 15. Extreme fear counts as a contrarian positive, extreme greed as a negative."
     },
     {
      "key": "btc",
@@ -2702,10 +2702,10 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +8.7%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +10.8%."
     }
    ],
-   "expected": 2.2,
+   "expected": 1.9,
    "expected_bias": "Neutral"
   },
   {
@@ -2713,9 +2713,9 @@
    "name": "BNB",
    "type": "crypto",
    "sub": "",
-   "price": 459.07,
-   "chg1d": 1.23,
-   "chg5d": 1.12,
+   "price": 463.55,
+   "chg1d": 2.21,
+   "chg5d": 2.1,
    "composite": -5.9,
    "bias": "Neutral",
    "confidence": 33,
@@ -2783,7 +2783,7 @@
      "score": 2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Crypto Fear and Greed 13. Extreme fear counts as a contrarian positive, extreme greed as a negative."
+     "detail": "Crypto Fear and Greed 15. Extreme fear counts as a contrarian positive, extreme greed as a negative."
     },
     {
      "key": "btc",
@@ -2823,10 +2823,10 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +7.0%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +8.1%."
     }
    ],
-   "expected": 2.2,
+   "expected": 1.9,
    "expected_bias": "Neutral"
   }
  ],
@@ -2877,7 +2877,7 @@
    "key": "sent",
    "name": "Crypto sentiment",
    "score": 2.0,
-   "detail": "Crypto Fear and Greed 13. Extreme fear counts as a contrarian positive, extreme greed as a negative.",
+   "detail": "Crypto Fear and Greed 15. Extreme fear counts as a contrarian positive, extreme greed as a negative.",
    "ok": true
   },
   {
@@ -2917,40 +2917,6 @@
  ],
  "errors": [],
  "history": [
-  {
-   "date": "2026-10-26",
-   "EURUSD=X": -22.8,
-   "GBPUSD=X": -15.1,
-   "USDJPY=X": 28.3,
-   "AUDUSD=X": -14.2,
-   "NZDUSD=X": -5.3,
-   "USDCAD=X": -17.9,
-   "USDCHF=X": 35.9,
-   "EURJPY=X": 10.5,
-   "GBPJPY=X": 25.0,
-   "EURGBP=X": -66.7,
-   "GC=F": -2.4,
-   "SI=F": -9.5,
-   "PL=F": -9.5,
-   "HG=F": -17.5,
-   "CL=F": -6.2,
-   "BZ=F": -15.6,
-   "NG=F": -25.0,
-   "ZW=F": -66.6,
-   "ZC=F": -66.6,
-   "ZS=F": -23.8,
-   "NQ=F": 4.0,
-   "ES=F": -1.7,
-   "YM=F": -1.2,
-   "RTY=F": -5.5,
-   "ZN=F": 18.1,
-   "ZB=F": 26.6,
-   "BTC-USD": -11.3,
-   "ETH-USD": -19.9,
-   "SOL-USD": -19.9,
-   "XRP-USD": -19.9,
-   "BNB-USD": -15.1
-  },
   {
    "date": "2026-10-27",
    "EURUSD=X": -30.1,
@@ -4930,6 +4896,40 @@
    "USDJPY=X": 69.2,
    "AUDUSD=X": -25.1,
    "NZDUSD=X": -26.5,
+   "USDCAD=X": 21.6,
+   "USDCHF=X": 59.2,
+   "EURJPY=X": 39.5,
+   "GBPJPY=X": 40.0,
+   "EURGBP=X": -30.0,
+   "GC=F": -45.2,
+   "SI=F": -45.2,
+   "PL=F": -38.1,
+   "HG=F": -17.5,
+   "CL=F": -15.7,
+   "BZ=F": -15.7,
+   "NG=F": -6.3,
+   "ZW=F": -40.5,
+   "ZC=F": -40.5,
+   "ZS=F": 2.4,
+   "NQ=F": -4.0,
+   "ES=F": -1.7,
+   "YM=F": -9.9,
+   "RTY=F": -14.4,
+   "ZN=F": -45.2,
+   "ZB=F": -45.2,
+   "BTC-USD": -6.5,
+   "ETH-USD": -5.9,
+   "SOL-USD": -5.9,
+   "XRP-USD": -5.9,
+   "BNB-USD": -5.9
+  },
+  {
+   "date": "2026-12-25",
+   "EURUSD=X": -41.9,
+   "GBPUSD=X": -30.1,
+   "USDJPY=X": 69.2,
+   "AUDUSD=X": -25.1,
+   "NZDUSD=X": -19.7,
    "USDCAD=X": 21.6,
    "USDCHF=X": 59.2,
    "EURJPY=X": 39.5,
