@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-27 15:57",
+ "generated_utc": "2026-12-27 20:31",
  "demo": false,
  "instruments": [
   {
@@ -7,9 +7,9 @@
    "name": "EUR/USD",
    "type": "forex",
    "sub": "",
-   "price": 1.06746,
-   "chg1d": -0.26,
-   "chg5d": 0.03,
+   "price": 1.06963,
+   "chg1d": 0.2,
+   "chg5d": -0.32,
    "composite": -41.9,
    "bias": "Strong bearish",
    "confidence": 44,
@@ -92,7 +92,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.7%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -2.5%."
     }
    ],
    "expected": -30.3,
@@ -488,9 +488,9 @@
    "name": "USD/CAD",
    "type": "forex",
    "sub": "",
-   "price": 1.4341,
-   "chg1d": -0.18,
-   "chg5d": -0.67,
+   "price": 1.434,
+   "chg1d": -0.19,
+   "chg5d": -0.68,
    "composite": 21.6,
    "bias": "Bullish",
    "confidence": 44,
@@ -679,9 +679,9 @@
    "name": "EUR/JPY",
    "type": "forex",
    "sub": "",
-   "price": 172.68,
-   "chg1d": -0.15,
-   "chg5d": -0.2,
+   "price": 172.77,
+   "chg1d": 0.05,
+   "chg5d": -0.3,
    "composite": 39.5,
    "bias": "Strong bullish",
    "confidence": 67,
@@ -727,11 +727,11 @@
    "name": "GBP/JPY",
    "type": "forex",
    "sub": "",
-   "price": 206.27,
-   "chg1d": -0.25,
-   "chg5d": -0.3,
-   "composite": 25.0,
-   "bias": "Bullish",
+   "price": 206.67,
+   "chg1d": 0.19,
+   "chg5d": 0.05,
+   "composite": 40.0,
+   "bias": "Strong bullish",
    "confidence": 67,
    "coverage": "3/3 factors live",
    "supports": [
@@ -761,14 +761,14 @@
     {
      "key": "trend",
      "name": "Price trend and momentum",
-     "score": -2.0,
+     "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.2%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move -1.0%."
     }
    ],
-   "expected": 25.0,
-   "expected_bias": "Bullish"
+   "expected": 47.5,
+   "expected_bias": "Strong bullish"
   },
   {
    "symbol": "EURGBP=X",
@@ -2236,9 +2236,9 @@
    "name": "Bitcoin",
    "type": "crypto",
    "sub": "",
-   "price": 49888.94,
-   "chg1d": 1.2,
-   "chg5d": 3.97,
+   "price": 50235.78,
+   "chg1d": 1.9,
+   "chg5d": 4.69,
    "composite": -6.5,
    "bias": "Neutral",
    "confidence": 36,
@@ -2338,7 +2338,7 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +5.2%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +6.0%."
     }
    ],
    "expected": 0.3,
@@ -2349,8 +2349,250 @@
    "name": "Ethereum",
    "type": "crypto",
    "sub": "",
-   "price": 1597.8,
-   "chg1d": 1.25,
+   "price": 1607.56,
+   "chg1d": 1.87,
+   "chg5d": 4.05,
+   "composite": -5.9,
+   "bias": "Neutral",
+   "confidence": 33,
+   "coverage": "12/12 factors live",
+   "supports": [
+    "Crypto sentiment",
+    "Risk appetite"
+   ],
+   "headwinds": [
+    "US dollar trend",
+    "Fed policy and rate expectations"
+   ],
+   "factors": [
+    {
+     "key": "policy",
+     "name": "Fed policy and rate expectations",
+     "score": -1.33,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Fed funds 4.14%, 2y yield 4.85% (+71bp). Market is pricing hikes. 2y moved +22bp in 1 month."
+    },
+    {
+     "key": "yields",
+     "name": "Treasury and real yields",
+     "score": -1.0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "10y real yield 2.86% (+7bp in 1m), 10y nominal 5.02% (+10bp). Falling real yields support gold and BTC."
+    },
+    {
+     "key": "macro",
+     "name": "Inflation and jobs data",
+     "score": 0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "CPI 3.7% y/y (+0.02pt vs 3m ago); PCE 3.8% y/y (+0.29pt vs 3m ago); NFP 3m avg +47k; unemployment 4.0% (-0.1pt in 3m). Hot data = hawkish = bearish; soft data = dovish = bullish."
+    },
+    {
+     "key": "usd",
+     "name": "US dollar trend",
+     "score": -2.0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "DXY 106.06, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+    },
+    {
+     "key": "risk",
+     "name": "Risk appetite",
+     "score": 1,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "VIX 14.8, S&P 500 -5.0% from its 3-month high. Positive means risk-on."
+    },
+    {
+     "key": "growth",
+     "name": "Global growth (stocks, China, copper)",
+     "score": 0.33,
+     "weight": 0.5,
+     "ok": true,
+     "detail": "Trend scores: US stocks +2, China stocks -1, copper +0. Positive means stronger global growth."
+    },
+    {
+     "key": "sent",
+     "name": "Crypto sentiment",
+     "score": 2.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Crypto Fear and Greed 16. Extreme fear counts as a contrarian positive, extreme greed as a negative."
+    },
+    {
+     "key": "btc",
+     "name": "Bitcoin lead",
+     "score": 0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Bitcoin trend score +0. Altcoins usually follow Bitcoin."
+    },
+    {
+     "key": "liquidity",
+     "name": "Fed liquidity (balance sheet, Treasury cash, reverse repo)",
+     "score": 0,
+     "weight": 2.0,
+     "ok": true,
+     "detail": "Fed net liquidity about 5,890 bn, +0.4% in 13 weeks (balance sheet minus Treasury cash and reverse repo). Positive means easing."
+    },
+    {
+     "key": "credit",
+     "name": "Credit spreads (high-yield)",
+     "score": 0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "High-yield spread 3.55 points, -0.08 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+    },
+    {
+     "key": "fci",
+     "name": "Financial conditions (Chicago Fed index)",
+     "score": 0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "Chicago Fed index -0.44, +0.08 in 13 weeks. Below zero is looser than average. Positive means easier conditions."
+    },
+    {
+     "key": "trend",
+     "name": "Price trend and momentum",
+     "score": -1.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +11.5%."
+    }
+   ],
+   "expected": 2.7,
+   "expected_bias": "Neutral"
+  },
+  {
+   "symbol": "SOL-USD",
+   "name": "Solana",
+   "type": "crypto",
+   "sub": "",
+   "price": 60.99,
+   "chg1d": 1.77,
+   "chg5d": 0.96,
+   "composite": -5.9,
+   "bias": "Neutral",
+   "confidence": 33,
+   "coverage": "12/12 factors live",
+   "supports": [
+    "Crypto sentiment",
+    "Risk appetite"
+   ],
+   "headwinds": [
+    "US dollar trend",
+    "Fed policy and rate expectations"
+   ],
+   "factors": [
+    {
+     "key": "policy",
+     "name": "Fed policy and rate expectations",
+     "score": -1.33,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Fed funds 4.14%, 2y yield 4.85% (+71bp). Market is pricing hikes. 2y moved +22bp in 1 month."
+    },
+    {
+     "key": "yields",
+     "name": "Treasury and real yields",
+     "score": -1.0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "10y real yield 2.86% (+7bp in 1m), 10y nominal 5.02% (+10bp). Falling real yields support gold and BTC."
+    },
+    {
+     "key": "macro",
+     "name": "Inflation and jobs data",
+     "score": 0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "CPI 3.7% y/y (+0.02pt vs 3m ago); PCE 3.8% y/y (+0.29pt vs 3m ago); NFP 3m avg +47k; unemployment 4.0% (-0.1pt in 3m). Hot data = hawkish = bearish; soft data = dovish = bullish."
+    },
+    {
+     "key": "usd",
+     "name": "US dollar trend",
+     "score": -2.0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "DXY 106.06, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
+    },
+    {
+     "key": "risk",
+     "name": "Risk appetite",
+     "score": 1,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "VIX 14.8, S&P 500 -5.0% from its 3-month high. Positive means risk-on."
+    },
+    {
+     "key": "growth",
+     "name": "Global growth (stocks, China, copper)",
+     "score": 0.33,
+     "weight": 0.5,
+     "ok": true,
+     "detail": "Trend scores: US stocks +2, China stocks -1, copper +0. Positive means stronger global growth."
+    },
+    {
+     "key": "sent",
+     "name": "Crypto sentiment",
+     "score": 2.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Crypto Fear and Greed 16. Extreme fear counts as a contrarian positive, extreme greed as a negative."
+    },
+    {
+     "key": "btc",
+     "name": "Bitcoin lead",
+     "score": 0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Bitcoin trend score +0. Altcoins usually follow Bitcoin."
+    },
+    {
+     "key": "liquidity",
+     "name": "Fed liquidity (balance sheet, Treasury cash, reverse repo)",
+     "score": 0,
+     "weight": 2.0,
+     "ok": true,
+     "detail": "Fed net liquidity about 5,890 bn, +0.4% in 13 weeks (balance sheet minus Treasury cash and reverse repo). Positive means easing."
+    },
+    {
+     "key": "credit",
+     "name": "Credit spreads (high-yield)",
+     "score": 0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "High-yield spread 3.55 points, -0.08 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
+    },
+    {
+     "key": "fci",
+     "name": "Financial conditions (Chicago Fed index)",
+     "score": 0,
+     "weight": 1.0,
+     "ok": true,
+     "detail": "Chicago Fed index -0.44, +0.08 in 13 weeks. Below zero is looser than average. Positive means easier conditions."
+    },
+    {
+     "key": "trend",
+     "name": "Price trend and momentum",
+     "score": -1.0,
+     "weight": 1.5,
+     "ok": true,
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +2.9%."
+    }
+   ],
+   "expected": 2.7,
+   "expected_bias": "Neutral"
+  },
+  {
+   "symbol": "XRP-USD",
+   "name": "XRP",
+   "type": "crypto",
+   "sub": "",
+   "price": 0.8061,
+   "chg1d": 0.28,
    "chg5d": 3.42,
    "composite": -5.9,
    "bias": "Neutral",
@@ -2459,249 +2701,7 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +10.8%."
-    }
-   ],
-   "expected": 2.7,
-   "expected_bias": "Neutral"
-  },
-  {
-   "symbol": "SOL-USD",
-   "name": "Solana",
-   "type": "crypto",
-   "sub": "",
-   "price": 60.67,
-   "chg1d": 1.24,
-   "chg5d": 0.43,
-   "composite": -5.9,
-   "bias": "Neutral",
-   "confidence": 33,
-   "coverage": "12/12 factors live",
-   "supports": [
-    "Crypto sentiment",
-    "Risk appetite"
-   ],
-   "headwinds": [
-    "US dollar trend",
-    "Fed policy and rate expectations"
-   ],
-   "factors": [
-    {
-     "key": "policy",
-     "name": "Fed policy and rate expectations",
-     "score": -1.33,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.85% (+71bp). Market is pricing hikes. 2y moved +22bp in 1 month."
-    },
-    {
-     "key": "yields",
-     "name": "Treasury and real yields",
-     "score": -1.0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "10y real yield 2.86% (+7bp in 1m), 10y nominal 5.02% (+10bp). Falling real yields support gold and BTC."
-    },
-    {
-     "key": "macro",
-     "name": "Inflation and jobs data",
-     "score": 0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "CPI 3.7% y/y (+0.02pt vs 3m ago); PCE 3.8% y/y (+0.29pt vs 3m ago); NFP 3m avg +47k; unemployment 4.0% (-0.1pt in 3m). Hot data = hawkish = bearish; soft data = dovish = bullish."
-    },
-    {
-     "key": "usd",
-     "name": "US dollar trend",
-     "score": -2.0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "DXY 106.06, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
-    },
-    {
-     "key": "risk",
-     "name": "Risk appetite",
-     "score": 1,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "VIX 14.8, S&P 500 -5.0% from its 3-month high. Positive means risk-on."
-    },
-    {
-     "key": "growth",
-     "name": "Global growth (stocks, China, copper)",
-     "score": 0.33,
-     "weight": 0.5,
-     "ok": true,
-     "detail": "Trend scores: US stocks +2, China stocks -1, copper +0. Positive means stronger global growth."
-    },
-    {
-     "key": "sent",
-     "name": "Crypto sentiment",
-     "score": 2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Crypto Fear and Greed 16. Extreme fear counts as a contrarian positive, extreme greed as a negative."
-    },
-    {
-     "key": "btc",
-     "name": "Bitcoin lead",
-     "score": 0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Bitcoin trend score +0. Altcoins usually follow Bitcoin."
-    },
-    {
-     "key": "liquidity",
-     "name": "Fed liquidity (balance sheet, Treasury cash, reverse repo)",
-     "score": 0,
-     "weight": 2.0,
-     "ok": true,
-     "detail": "Fed net liquidity about 5,890 bn, +0.4% in 13 weeks (balance sheet minus Treasury cash and reverse repo). Positive means easing."
-    },
-    {
-     "key": "credit",
-     "name": "Credit spreads (high-yield)",
-     "score": 0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "High-yield spread 3.55 points, -0.08 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
-    },
-    {
-     "key": "fci",
-     "name": "Financial conditions (Chicago Fed index)",
-     "score": 0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "Chicago Fed index -0.44, +0.08 in 13 weeks. Below zero is looser than average. Positive means easier conditions."
-    },
-    {
-     "key": "trend",
-     "name": "Price trend and momentum",
-     "score": -1.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +2.4%."
-    }
-   ],
-   "expected": 2.7,
-   "expected_bias": "Neutral"
-  },
-  {
-   "symbol": "XRP-USD",
-   "name": "XRP",
-   "type": "crypto",
-   "sub": "",
-   "price": 0.8036,
-   "chg1d": -0.03,
-   "chg5d": 3.1,
-   "composite": -5.9,
-   "bias": "Neutral",
-   "confidence": 33,
-   "coverage": "12/12 factors live",
-   "supports": [
-    "Crypto sentiment",
-    "Risk appetite"
-   ],
-   "headwinds": [
-    "US dollar trend",
-    "Fed policy and rate expectations"
-   ],
-   "factors": [
-    {
-     "key": "policy",
-     "name": "Fed policy and rate expectations",
-     "score": -1.33,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Fed funds 4.14%, 2y yield 4.85% (+71bp). Market is pricing hikes. 2y moved +22bp in 1 month."
-    },
-    {
-     "key": "yields",
-     "name": "Treasury and real yields",
-     "score": -1.0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "10y real yield 2.86% (+7bp in 1m), 10y nominal 5.02% (+10bp). Falling real yields support gold and BTC."
-    },
-    {
-     "key": "macro",
-     "name": "Inflation and jobs data",
-     "score": 0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "CPI 3.7% y/y (+0.02pt vs 3m ago); PCE 3.8% y/y (+0.29pt vs 3m ago); NFP 3m avg +47k; unemployment 4.0% (-0.1pt in 3m). Hot data = hawkish = bearish; soft data = dovish = bullish."
-    },
-    {
-     "key": "usd",
-     "name": "US dollar trend",
-     "score": -2.0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "DXY 106.06, above its 50-day average, +2.3% in 1 month. Positive means a weaker dollar."
-    },
-    {
-     "key": "risk",
-     "name": "Risk appetite",
-     "score": 1,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "VIX 14.8, S&P 500 -5.0% from its 3-month high. Positive means risk-on."
-    },
-    {
-     "key": "growth",
-     "name": "Global growth (stocks, China, copper)",
-     "score": 0.33,
-     "weight": 0.5,
-     "ok": true,
-     "detail": "Trend scores: US stocks +2, China stocks -1, copper +0. Positive means stronger global growth."
-    },
-    {
-     "key": "sent",
-     "name": "Crypto sentiment",
-     "score": 2.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Crypto Fear and Greed 16. Extreme fear counts as a contrarian positive, extreme greed as a negative."
-    },
-    {
-     "key": "btc",
-     "name": "Bitcoin lead",
-     "score": 0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Bitcoin trend score +0. Altcoins usually follow Bitcoin."
-    },
-    {
-     "key": "liquidity",
-     "name": "Fed liquidity (balance sheet, Treasury cash, reverse repo)",
-     "score": 0,
-     "weight": 2.0,
-     "ok": true,
-     "detail": "Fed net liquidity about 5,890 bn, +0.4% in 13 weeks (balance sheet minus Treasury cash and reverse repo). Positive means easing."
-    },
-    {
-     "key": "credit",
-     "name": "Credit spreads (high-yield)",
-     "score": 0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "High-yield spread 3.55 points, -0.08 in 1 month. Tight and tightening is risk-on. Positive means calm credit."
-    },
-    {
-     "key": "fci",
-     "name": "Financial conditions (Chicago Fed index)",
-     "score": 0,
-     "weight": 1.0,
-     "ok": true,
-     "detail": "Chicago Fed index -0.44, +0.08 in 13 weeks. Below zero is looser than average. Positive means easier conditions."
-    },
-    {
-     "key": "trend",
-     "name": "Price trend and momentum",
-     "score": -1.0,
-     "weight": 1.5,
-     "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +2.0%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +2.3%."
     }
    ],
    "expected": 5.1,
@@ -2712,9 +2712,9 @@
    "name": "BNB",
    "type": "crypto",
    "sub": "",
-   "price": 469.45,
-   "chg1d": 0.62,
-   "chg5d": 1.78,
+   "price": 471.02,
+   "chg1d": 0.95,
+   "chg5d": 2.12,
    "composite": -5.9,
    "bias": "Neutral",
    "confidence": 33,
@@ -2822,7 +2822,7 @@
      "score": -1.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +4.2%."
+     "detail": "Price is below its 50-day and below its 200-day average; 20-day move +4.5%."
     }
    ],
    "expected": 5.1,
@@ -4932,7 +4932,7 @@
    "USDCAD=X": 21.6,
    "USDCHF=X": 59.2,
    "EURJPY=X": 39.5,
-   "GBPJPY=X": 25.0,
+   "GBPJPY=X": 40.0,
    "EURGBP=X": -30.0,
    "GC=F": -45.2,
    "SI=F": -45.2,
