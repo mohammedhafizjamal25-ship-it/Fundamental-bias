@@ -1,10 +1,10 @@
 {
- "generated_utc": "2026-12-28 04:59",
+ "generated_utc": "2026-12-28 14:03",
  "demo": false,
  "market": {
-  "gold": 3624.4,
-  "dxy": 106.3,
-  "btc": 48294.0,
+  "gold": 3601.2,
+  "dxy": 106.42,
+  "btc": 48555.0,
   "us10y": 5.02,
   "real10y": 2.86
  },
@@ -46,7 +46,7 @@
      "score": -2.0,
      "weight": 1.5,
      "ok": true,
-     "detail": "DXY 106.30, above its 50d average (103.77), +2.2% in 1m. 60d correlation with gold: -0.23."
+     "detail": "DXY 106.42, above its 50d average (103.77), +2.3% in 1m. 60d correlation with gold: -0.24."
     },
     {
      "key": "risk",
@@ -54,7 +54,7 @@
      "score": 0,
      "weight": 1.0,
      "ok": true,
-     "detail": "VIX 14.8, S&P 500 -5.0% from 3m high. Fear lifts gold, hurts BTC."
+     "detail": "VIX 17.0, S&P 500 -5.0% from 3m high. Fear lifts gold, hurts BTC."
     },
     {
      "key": "demand",
@@ -83,9 +83,9 @@
    "coverage": "7/7 factors live"
   },
   "btc": {
-   "composite": -36.1,
+   "composite": -44.4,
    "bias": "Strong bearish",
-   "expected": -37.5,
+   "expected": -49.9,
    "expected_bias": "Strong bearish",
    "confidence": 57,
    "factors": [
@@ -119,15 +119,15 @@
      "score": -2.0,
      "weight": 1.0,
      "ok": true,
-     "detail": "DXY 106.30, above its 50d average (103.77), +2.2% in 1m. 60d correlation with gold: -0.23."
+     "detail": "DXY 106.42, above its 50d average (103.77), +2.3% in 1m. 60d correlation with gold: -0.24."
     },
     {
      "key": "risk",
      "name": "Geopolitical risk and safe haven",
-     "score": 1,
+     "score": 0,
      "weight": 1.5,
      "ok": true,
-     "detail": "VIX 14.8, S&P 500 -5.0% from 3m high. Fear lifts gold, hurts BTC."
+     "detail": "VIX 17.0, S&P 500 -5.0% from 3m high. Fear lifts gold, hurts BTC."
     },
     {
      "key": "demand",
@@ -146,9 +146,7 @@
      "detail": "Gold: gold below its 50d/200d averages, managed-money gold positioning at 26th percentile (3y). BTC: BTC below its 50d/200d averages, crypto Fear & Greed 13. Crowded positioning is treated as a contrarian warning."
     }
    ],
-   "supports": [
-    "Geopolitical risk and safe haven"
-   ],
+   "supports": [],
    "headwinds": [
     "Central banks, ETFs, physical demand",
     "US dollar (DXY)"
@@ -422,7 +420,7 @@
   {
    "date": "2026-12-28",
    "gold": -38.9,
-   "btc": -36.1
+   "btc": -44.4
   }
  ]
 }
